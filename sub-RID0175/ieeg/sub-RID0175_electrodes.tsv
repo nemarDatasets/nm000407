@@ -1,0 +1,38 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LAF01-LAF02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LAF02-LAF03	-27.0	40.5	23.5	n/a	-18.829	39.272	74.918	left rostral middle frontal
+LAF03-LAF04	-31.0	41.0	28.5	n/a	-21.901	39.09	78.669	left rostral middle frontal
+RA01-RA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA02-RA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA03-RA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RAFA01-RAFA02	11.0	54.0	-24.5	n/a	10.621	61.313	39.325	right lateral orbitofrontal
+RAFA02-RAFA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RAFA03-RAFA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RAFB01-RAFB02	19.5	38.5	-19.5	n/a	19.429	47.431	39.827	right lateral orbitofrontal
+RAFC01-RAFC02	37.0	40.5	-18.5	n/a	33.069	48.145	41.65	right pars orbitalis
+RAFC02-RAFC03	42.5	41.0	-15.5	n/a	36.742	48.433	44.917	right pars orbitalis
+RAFC03-RAFC04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RCA01-RCA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RCA02-RCA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RCA03-RCA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RCB01-RCB02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RCB02-RCB03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RCB03-RCB04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RCC01-RCC02	43.5	18.0	3.5	n/a	37.807	23.521	54.319	right pars opercularis
+RCC02-RCC03	48.5	20.0	7.0	n/a	41.541	24.179	57.255	right pars opercularis
+RCC03-RCC04	53.0	21.5	10.5	n/a	45.517	24.801	60.196	right pars opercularis
+RH01-RH02	26.0	-18.0	-19.0	n/a	25.173	-2.127	30.935	right hippocampus
+RH02-RH03	32.0	-17.5	-19.5	n/a	29.924	-1.741	30.739	right hippocampus
+RH03-RH04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPA01-RPA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPA02-RPA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPA03-RPA04	42.0	-3.0	45.0	n/a	40.069	-0.954	79.518	right precentral
+RPB01-RPB02	27.0	5.5	61.0	n/a	26.893	4.317	96.519	right superior frontal
+RPB02-RPB03	28.0	4.5	66.0	n/a	28.73	2.329	100.681	right superior frontal
+RPB03-RPB04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPFA01-RPFA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPFA02-RPFA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPFA03-RPFA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPFB01-RPFB02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPFB02-RPFB03	32.0	40.5	21.0	n/a	30.268	38.71	72.104	right rostral middle frontal
+RPFB03-RPFB04	36.5	41.0	25.0	n/a	33.537	37.973	75.664	right rostral middle frontal

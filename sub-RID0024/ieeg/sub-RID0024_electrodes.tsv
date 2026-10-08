@@ -1,0 +1,87 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+RG01-RG02	38.0	23.0	31.5	n/a	56.368	25.679	-3.665	right superior temporal
+RG02-RG03	45.5	17.5	31.5	n/a	60.786	17.38	-1.208	right superior temporal
+RG03-RG04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG04-RG05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG05-RG06	61.5	-2.5	32.5	n/a	66.702	-10.31	4.486	right superior temporal
+RG06-RG07	62.5	-10.5	33.0	n/a	65.511	-19.927	6.123	right superior temporal
+RG07-RG08	62.5	-20.0	34.0	n/a	62.426	-29.358	8.031	right superior temporal
+RG08-RG09	48.0	0.5	36.0	n/a	56.63	-1.37	6.382	right superior temporal
+RG09-RG10	37.0	23.5	37.5	n/a	55.186	27.335	5.691	right pars orbitalis
+RG10-RG11	44.5	18.0	38.5	n/a	59.012	19.554	8.765	right precentral
+RG11-RG12	50.0	11.5	38.5	n/a	61.259	10.808	9.979	right precentral
+RG12-RG13	54.0	4.0	38.5	n/a	62.764	1.149	11.748	right precentral
+RG13-RG14	57.0	-4.0	38.5	n/a	62.631	-8.855	14.228	right postcentral
+RG14-RG15	59.0	-12.0	38.0	n/a	62.081	-18.513	15.269	right superior temporal
+RG15-RG16	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG16-RG17	45.5	6.0	42.0	n/a	57.986	6.308	15.733	right precentral
+RG17-RG18	33.0	32.5	44.0	n/a	56.876	39.605	14.248	right pars triangularis
+RG18-RG19	38.5	24.5	43.0	n/a	57.249	29.617	15.143	right pars triangularis
+RG19-RG20	44.5	18.5	43.5	n/a	58.997	20.678	16.414	right pars opercularis
+RG20-RG21	49.5	11.5	42.5	n/a	60.797	11.296	16.642	right precentral
+RG21-RG22	53.0	3.5	41.0	n/a	61.812	1.267	16.941	right precentral
+RG22-RG23	56.0	-4.0	40.5	n/a	62.117	-8.694	17.341	right postcentral
+RG23-RG24	58.5	-12.0	39.5	n/a	61.973	-18.369	17.82	right postcentral
+RG24-RG25	45.5	10.5	44.0	n/a	60.225	11.157	21.262	right pars opercularis
+RG25-RG26	34.0	33.0	49.0	n/a	58.69	40.422	24.661	right rostral middle frontal
+RG26-RG27	38.5	25.0	48.5	n/a	58.309	30.769	25.173	right pars triangularis
+RG27-RG28	42.5	17.5	47.5	n/a	57.624	21.169	25.225	right pars opercularis
+RG28-RG29	47.0	10.0	46.5	n/a	58.639	11.139	25.524	right pars opercularis
+RG29-RG30	51.0	2.0	46.0	n/a	60.152	1.302	25.765	right precentral
+RG30-RG31	54.5	-5.5	45.5	n/a	61.453	-8.273	26.05	right precentral
+RG31-RG32	57.5	-13.0	44.5	n/a	62.02	-18.017	26.427	right postcentral
+RG32-RG33	40.5	11.0	49.0	n/a	56.078	15.557	30.172	right supramarginal
+RG33-RG34	24.5	35.5	54.0	n/a	51.978	49.39	34.689	right rostral middle frontal
+RG34-RG35	30.5	29.5	54.0	n/a	54.674	40.36	35.825	right rostral middle frontal
+RG35-RG36	36.5	23.0	54.0	n/a	56.236	31.0	36.087	right rostral middle frontal
+RG36-RG37	40.5	15.0	53.0	n/a	56.288	20.647	34.983	right pars opercularis
+RG37-RG38	43.0	7.0	51.5	n/a	55.349	10.654	33.531	right pars opercularis
+RG38-RG39	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG39-RG40	51.5	-9.0	50.5	n/a	57.945	-9.241	34.566	right precentral
+RG40-RG41	36.0	11.5	54.5	n/a	51.576	19.53	38.601	right rostral middle frontal
+RG41-RG42	21.0	32.5	58.0	n/a	46.584	48.43	41.948	right rostral middle frontal
+RG42-RG43	27.5	26.5	58.0	n/a	50.531	39.256	43.409	right rostral middle frontal
+RG43-RG44	33.5	20.0	58.0	n/a	52.66	30.06	44.108	right rostral middle frontal
+RG44-RG45	38.0	12.5	58.0	n/a	53.37	20.082	43.946	right rostral middle frontal
+RG45-RG46	40.5	4.0	57.5	n/a	52.331	10.055	43.517	right caudal middle frontal
+RG46-RG47	43.5	-4.0	56.5	n/a	52.22	0.442	42.478	right precentral
+RG47-RG48	48.0	-11.5	56.0	n/a	54.181	-9.68	42.641	right precentral
+RG48-RG49	33.5	5.5	60.0	n/a	47.392	15.033	46.502	right precentral
+RG49-RG50	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG50-RG51	27.0	15.5	64.0	n/a	44.946	30.73	52.79	right rostral middle frontal
+RG51-RG52	32.5	9.0	63.0	n/a	47.785	21.466	53.387	right rostral middle frontal
+RG52-RG53	36.5	2.5	62.5	n/a	48.528	11.549	51.707	right caudal middle frontal
+RG53-RG54	39.5	-5.5	62.0	n/a	47.826	1.533	50.221	right caudal middle frontal
+RG54-RG55	43.0	-13.5	61.5	n/a	48.823	-7.991	50.046	right precentral
+RG55-RG56	47.0	-21.0	59.5	n/a	50.698	-17.579	49.241	right precentral
+RG56-RG57	31.0	-2.0	62.0	n/a	42.133	10.507	52.022	right postcentral
+RG57-RG58	15.5	17.5	66.5	n/a	34.362	38.91	56.734	right superior frontal
+RG58-RG59	21.0	10.5	68.0	n/a	36.907	29.369	58.873	right rostral middle frontal
+RG59-RG60	26.0	4.0	67.5	n/a	39.011	19.935	59.561	right caudal middle frontal
+RG63-RG64	41.0	-25.0	65.0	n/a	44.627	-18.409	55.083	right precentral
+AD01-AD02	22.5	-5.0	24.0	n/a	26.271	9.161	-13.612	right hippocampus
+AD02-AD03	25.5	-1.0	24.0	n/a	30.866	10.598	-13.151	right hippocampus
+AD03-AD04	28.5	3.0	23.5	n/a	35.654	12.28	-13.208	right hippocampus
+AOF01-AOF02	6.0	50.5	43.5	n/a	34.342	64.004	7.113	right lateral orbitofrontal
+AOF02-AOF03	13.5	47.0	43.0	n/a	42.142	58.092	7.725	right lateral orbitofrontal
+AOF03-AOF04	20.5	43.0	43.5	n/a	49.443	52.91	9.458	right pars triangularis
+AS01-AS02	52.0	3.5	46.5	n/a	61.746	2.835	25.633	right precentral
+AS02-AS03	49.5	0.0	51.0	n/a	58.612	0.866	34.04	right precentral
+AS03-AS04	47.0	-3.5	56.0	n/a	55.41	-1.075	41.952	right precentral
+FD01-FD02	-9.0	50.0	43.0	n/a	15.764	68.99	3.381	right medial orbitofrontal
+FD02-FD03	-5.0	49.5	43.0	n/a	19.869	67.319	4.237	right lateral orbitofrontal
+FD03-FD04	-1.0	49.0	43.0	n/a	24.041	65.62	5.589	right lateral orbitofrontal
+HD01-HD02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+HD02-HD03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+HD03-HD04	34.5	-5.5	24.0	n/a	38.706	1.832	-13.719	right fusiform
+MS01-MS02	32.0	11.5	14.5	n/a	42.613	16.655	-30.597	right inferior temporal
+MS02-MS03	39.0	12.0	15.5	n/a	51.66	13.364	-26.469	right inferior temporal
+MS03-MS04	45.0	11.5	18.0	n/a	57.859	10.528	-20.406	right inferior temporal
+POF01-POF02	8.0	29.0	35.5	n/a	23.523	44.575	-4.135	right lateral orbitofrontal
+POF02-POF03	15.5	31.5	36.0	n/a	33.418	42.977	-2.049	right lateral orbitofrontal
+POF03-POF04	22.0	31.5	36.5	n/a	42.335	40.487	0.627	right lateral orbitofrontal
+POF04-POF05	29.0	30.0	38.5	n/a	50.46	37.528	4.901	right lateral orbitofrontal
+POF05-POF06	36.0	27.0	41.5	n/a	56.317	33.016	11.421	right pars orbitalis
+PT01-PT02	57.0	-55.0	26.5	n/a	45.44	-62.323	0.397	right lateral occipital
+PT02-PT03	60.0	-46.5	29.0	n/a	50.477	-54.745	3.17	right inferior parietal
+PT03-PT04	62.0	-37.5	32.0	n/a	55.115	-46.404	6.041	right inferior parietal

@@ -1,0 +1,68 @@
+# Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)
+
+## Overview
+NEMAR redistribution of Pennsieve Discover dataset 414, version 1 (doi:10.26275/xhte-d11l; Penn CNT; licence on the record:
+"Creative Commons Attribution - NonCommercial-ShareAlike", written here as CC-BY-NC-SA-4.0). It accompanies
+Ong, Pattnaik et al., "Normative intracranial EEG highlights epileptic abnormalities across wakefulness and sleep"
+(medRxiv 2025, doi:10.1101/2025.09.10.25335533).
+
+**This is a processed-data (derivative) dataset.** The EDF clips are the authors' preprocessed signals (bipolar montage,
+powerline notch, downsampled, demeaned); the raw recordings are not part of the release.
+
+Release description (verbatim): Data for the manuscript titled "Normative intracranial EEG highlights epileptic abnormalities across wakefulness and sleep"
+
+Code is available on Github and upon request.
+
+Data consists of processed EEG clips, z-scores computed from sleep and awake normative atlases, and associated deidentified metadata.
+
+Some data is derived from the Open MNI iEEG Atlas, if using this data, please also cite the MNI group accordingly:
+
+Frauscher, B. et al., 2018. Atlas of the normal intracranial electroencephalogram: Neurophysiological awake activity in different cortical areas. Brain. https://doi.org/10.1093/brain/awy035
+
+Frauscher B, et al., 2018. High frequency oscillations in the normal human brain. Annals of Neurology. https://doi.org/10.1002/ana.25304
+
+von Ellenrieder N, et al., 2019. How the human brain sleeps: Direct cortical recordings from normal human sleep. Annals of Neurology. https://doi.org/10.1002/ana.25651
+
+## Contents
+- 108 participants (sub-RID####, the Penn research IDs used by the authors), 3151 clips, 22.32 h in total.
+  Clips per state: {'sleepN2': 925, 'sleepN3': 803, 'wake': 945, 'sleepREM': 478}. File name: `sub-<id>/ieeg/sub-<id>_task-<state>_run-<k>_ieeg.edf`, where `state` is
+  `wake`, `sleepN2`, `sleepN3` or `sleepREM` (release codes W, N2, N3, R) and `k` = release clip index + 1.
+  The original file name of each clip is in `sourcedata/pennsieve-414-v1/edf_mapping.tsv`.
+- `_channels.tsv`: bipolar channel names from the EDF, units and sampling rate from the EDF header, plus per-channel
+  region, seizure-onset-zone flag, mean spike rate and resection flag from the release metadata (see channels.json).
+- `participants.tsv`: Engel outcome at 12 and 24 months (release metadata) and the authors' 'bad sleep staging' flag.
+- `sourcedata/pennsieve-414-v1/`: every non-EDF file of the release, byte-identical: `files/features/all_features.npz`
+  (band power / coherence features, normative z-scores; dims documented in the npz), `files/metadata/`
+  (`combined_atlas_metadata.csv`: per-bipolar-channel MNI/mm/voxel coordinates, atlas regions, SOZ, spike rates,
+  resection and Engel for HUP and the MNI Open iEEG Atlas channels; `normative_parameters.json`; `resected_channels.pkl`;
+  `bad_sleep_stage_patients.npy`), `files/processed_eeg_final/existing_files.csv` and `empty_files.txt` (the authors'
+  lists of written and empty clips), the Pennsieve readme, manifest, changelog, banner and file records, and the Pennsieve
+  file listing with checksums.
+
+## Processing (from the paper's Methods)
+Night-time (8 PM-8 AM) 12-h recordings at least 24 h after implantation without clinical seizures were staged in 30-s
+epochs with SleepSEEG; for each stage the 30-s interval at the midpoint of the longest continuous run was selected. Awake
+clips were selected outside the night period: artifact free, 2 h before seizure onset, 2/6/12 h before
+subclinical/focal/generalized seizures, minimal interictal spikes, at least 24 h after implantation. Scalp and EKG
+channels and artifact-dominated channels were removed; bipolar re-referencing between adjacent contacts; second-order IIR
+notch (Q=100) at 60, 120 and 180 Hz, zero phase; downsampling to the lowest factor above 200 Hz; channel mean removed.
+Recording sampling rates were 256-1024 Hz before processing.
+
+## Changes made for NEMAR
+Clips renamed to BIDS and sidecars written. In each EDF only the day of the header start date was set to 01 (the date is
+the authors' processing date, 03/04 June 2024); all other bytes are unchanged. SHA-256 of every original EDF is in
+`edf_mapping.tsv`.
+
+## Privacy
+EDF patient field is `X X X X` in the release. No names, hospital record numbers or acquisition dates are present; the only
+date (EDF processing date) keeps year and month with day 01. Subject codes are the authors' research IDs.
+
+## Ethics approval
+medRxiv author declarations of the paper: "The Institutional Review Board of the University of Pennsylvania gave ethical
+approval for this work."
+
+## Funding
+Verbatim from the paper's Funding statement (see dataset_description.json).
+
+## Licence
+CC-BY-NC-SA-4.0 (Pennsieve licence field: "Creative Commons Attribution - NonCommercial-ShareAlike"). Non-commercial use only.

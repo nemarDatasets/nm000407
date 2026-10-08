@@ -1,0 +1,85 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+RA01-RA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA02-RA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA03-RA04	46.0	5.5	30.0	n/a	31.822	8.386	61.193	right precentral
+RA04-RA05	50.5	7.0	33.0	n/a	35.662	9.519	63.887	right precentral
+RA05-RA06	55.0	8.5	35.5	n/a	39.745	10.657	66.609	right precentral
+RB01-RB02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB02-RB03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB03-RB04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB04-RB05	52.5	-1.5	22.5	n/a	38.522	0.379	53.745	right precentral
+RB05-RB06	57.5	-1.5	22.0	n/a	43.211	0.28	53.617	right precentral
+RB06-RB07	62.5	-3.5	22.0	n/a	48.113	-0.261	53.848	right postcentral
+RB07-RB08	68.0	-5.0	22.0	n/a	53.286	-0.35	53.777	right postcentral
+RC01-RC02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC02-RC03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC03-RC04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC04-RC05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC05-RC06	58.5	2.5	25.5	n/a	43.985	4.841	56.648	right precentral
+RC06-RC07	63.0	2.0	26.5	n/a	48.977	5.374	58.016	right precentral
+RC07-RC08	67.5	2.0	28.0	n/a	53.483	5.896	59.327	right precentral
+RD01-RD02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD02-RD03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD03-RD04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD04-RD05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD05-RD06	58.0	-52.0	40.0	n/a	46.271	-45.305	63.545	right inferior parietal
+RD06-RD07	63.0	-52.0	42.0	n/a	50.515	-46.116	65.266	right inferior parietal
+RD07-RD08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE01-RE02	10.5	-53.5	27.0	n/a	7.804	-46.716	54.247	right precuneus
+RE10-RE11	63.0	-59.5	26.0	n/a	51.773	-51.477	51.265	right inferior parietal
+RE02-RE03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE03-RE04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE04-RE05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE05-RE06	38.5	-58.5	24.0	n/a	27.22	-49.269	52.68	right inferior parietal
+RE06-RE07	43.0	-59.5	24.0	n/a	32.186	-49.796	52.358	right inferior parietal
+RE07-RE08	47.5	-59.5	24.0	n/a	37.152	-50.323	52.036	right inferior parietal
+RE08-RE09	52.5	-59.5	24.5	n/a	42.118	-50.85	51.714	right inferior parietal
+RE09-RE10	58.0	-59.5	25.5	n/a	47.067	-51.161	51.504	right inferior parietal
+RF01-RF02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF02-RF03	22.0	15.5	48.5	n/a	10.342	14.062	77.774	right superior frontal
+RF03-RF04	27.5	18.5	50.5	n/a	14.5	15.878	79.724	right caudal middle frontal
+RF04-RF05	32.5	21.0	53.0	n/a	18.882	17.916	81.815	right caudal middle frontal
+RF05-RF06	37.0	22.5	54.5	n/a	23.328	19.968	83.353	right caudal middle frontal
+RF06-RF07	41.0	23.5	55.5	n/a	27.307	21.793	84.723	right caudal middle frontal
+RF07-RF08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG01-RG02	37.5	2.0	-8.5	n/a	24.557	5.239	27.06	right insula
+RG10-RG11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG11-RG12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG02-RG03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG03-RG04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG04-RG05	34.5	1.5	9.5	n/a	22.871	3.547	41.863	right insula
+RG05-RG06	34.0	0.5	14.5	n/a	22.331	2.988	46.614	right insula
+RG06-RG07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG07-RG08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG08-RG09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG09-RG10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH01-RH02	23.5	-16.5	10.0	n/a	13.385	-12.717	42.003	right thalamus proper
+RH10-RH11	41.5	-18.5	58.5	n/a	28.436	-15.927	84.394	right precentral
+RH11-RH12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH02-RH03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH03-RH04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH04-RH05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH05-RH06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH06-RH07	35.5	-16.5	35.5	n/a	21.282	-15.021	65.422	right precentral
+RH07-RH08	38.0	-16.0	39.5	n/a	23.212	-15.296	70.013	right precentral
+RH08-RH09	40.0	-16.5	44.0	n/a	24.946	-15.345	74.135	right postcentral
+RH09-RH10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI01-RI02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI02-RI03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI03-RI04	23.0	-5.5	49.0	n/a	12.935	-2.775	77.746	right caudal middle frontal
+RI04-RI05	29.5	-7.0	48.5	n/a	17.827	-3.98	78.195	right caudal middle frontal
+RI05-RI06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI06-RI07	41.5	-9.0	48.5	n/a	27.153	-5.953	78.707	right precentral
+RI07-RI08	46.0	-9.0	49.5	n/a	32.045	-7.158	79.156	right precentral
+RJ01-RJ02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ10-RJ11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ02-RJ03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ03-RJ04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ04-RJ05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ05-RJ06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ06-RJ07	55.5	16.0	13.0	n/a	41.856	19.056	46.856	right pars opercularis
+RJ07-RJ08	60.5	15.5	13.0	n/a	46.734	19.612	47.091	right pars opercularis
+RJ08-RJ09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ09-RJ10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA06-RA07	58.5	9.0	38.5	n/a	43.799	11.349	69.661	right precentral
+RA07-RA08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

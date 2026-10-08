@@ -1,0 +1,57 @@
+{
+  "Name": "Normative iEEG sleep and wake atlases (HUP processed clips)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-SA-4.0",
+  "Authors": [
+    "Akash Pattnaik",
+    "Brian Litt"
+  ],
+  "Acknowledgements": "Pennsieve record (doi:10.26275/xhte-d11l) published 2024-10-07 by Penn CNT, The University of Pennsylvania.",
+  "HowToAcknowledge": "Cite the dataset (https://doi.org/10.26275/xhte-d11l) and Ong, Pattnaik et al., 'Normative intracranial EEG highlights epileptic abnormalities across wakefulness and sleep', medRxiv 2025, https://doi.org/10.1101/2025.09.10.25335533. The release asks users of the MNI-derived parts to also cite Frauscher et al. 2018 (Brain, doi:10.1093/brain/awy035), Frauscher et al. 2018 (Ann Neurol, doi:10.1002/ana.25304) and von Ellenrieder et al. 2019 (Ann Neurol, doi:10.1002/ana.25651).",
+  "Funding": [
+    "B.L. received funding from NINDS grants R01-NS-125137 and DP1-NS-122038, Jonathan and Bonnie Rothberg, the Mirowski Family Foundation and Neil and Barbara Smit.",
+    "W.K.S.O received funding from NSF-GRFP DGE-1845298.",
+    "N.S. was supported by the National Institute Of Neurological Disorders And Stroke of the National Institutes of Health under award number K99NS138680.",
+    "K.A.D. received funding from NINDS R01-NS-116504.",
+    "E.C.C. received support from the National Institute of Neurological Disorders and Stroke (NINDS; NINDS K23 NS121401-01A1) and the Burroughs Wellcome Fund."
+  ],
+  "EthicsApprovals": [
+    "The Institutional Review Board of the University of Pennsylvania gave ethical approval for this work."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.26275/xhte-d11l",
+    "https://discover.pennsieve.io/datasets/414/version/1",
+    "https://doi.org/10.1101/2025.09.10.25335533",
+    "https://github.com/penn-cnt/Pattnaik-sleep-atlas",
+    "https://doi.org/10.1093/brain/awy035",
+    "https://doi.org/10.1002/ana.25304",
+    "https://doi.org/10.1002/ana.25651"
+  ],
+  "Keywords": [
+    "epilepsy",
+    "normative",
+    "seeg",
+    "ieeg",
+    "sleep",
+    "ecog"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Pattnaik-sleep-atlas preprocessing (data authors)",
+      "CodeURL": "https://github.com/penn-cnt/Pattnaik-sleep-atlas",
+      "Description": "Per the paper (Methods): 12-h night-time recordings staged with SleepSEEG; the 30-s interval at the midpoint of the longest continuous run of each stage selected; awake clips selected outside the night period (artifact-free, away from seizures, >=24 h after implantation); scalp/EKG channels removed; artifact channels removed; bipolar re-referencing; 60/120/180 Hz IIR notch (Q=100, zero-phase); downsampling to the lowest factor above 200 Hz; channel mean removed."
+    },
+    {
+      "Name": "NEMAR repackaging (b3w5_build_normative.py)",
+      "Description": "Renamed clips to BIDS, wrote sidecars from the EDF headers and the release metadata, set the day of the EDF header processing date to 01; no signal change."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.26275/xhte-d11l",
+      "URL": "https://discover.pennsieve.io/datasets/414/version/1",
+      "Version": "1"
+    }
+  ]
+}

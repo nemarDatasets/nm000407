@@ -1,0 +1,153 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	description	region	soz	spike_rate	resected
+LA01-LA02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left amygdala	True	43.96	n/a
+LA02-LA03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left amygdala	True	48.37	n/a
+LA03-LA04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LA04-LA05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LA05-LA06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LA06-LA07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LA07-LA08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LA08-LA09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left middle temporal	False	n/a	n/a
+LA09-LA10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left middle temporal	False	n/a	n/a
+LA10-LA11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left middle temporal	False	0.1835	n/a
+LA11-LA12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LB01-LB02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left hippocampus	True	50.87	n/a
+LB02-LB03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LB03-LB04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LB04-LB05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LB05-LB06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LB06-LB07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LB07-LB08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LB08-LB09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left middle temporal	False	2.992	n/a
+LB09-LB10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left middle temporal	False	0.0785	n/a
+LB10-LB11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LB11-LB12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LC01-LC02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LC02-LC03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left pars orbitalis	False	n/a	n/a
+LC03-LC04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left pars orbitalis	False	n/a	n/a
+LC04-LC05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left pars opercularis	False	n/a	n/a
+LC05-LC06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left pars triangularis	False	n/a	n/a
+LC06-LC07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left pars triangularis	False	n/a	n/a
+LC07-LC08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LC08-LC09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LC09-LC10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LC10-LC11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LC11-LC12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LD01-LD02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left lateral orbitofrontal	False	0.131	n/a
+LD02-LD03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left lateral orbitofrontal	False	0.131	n/a
+LD03-LD04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LD04-LD05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LD05-LD06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LD06-LD07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LD07-LD08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LD08-LD09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LD09-LD10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left rostral middle frontal	False	n/a	n/a
+LD10-LD11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left rostral middle frontal	False	1.339	n/a
+LD11-LD12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left superior frontal	False	n/a	n/a
+LE01-LE02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LE02-LE03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LE03-LE04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LE04-LE05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LE05-LE06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LE06-LE07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left pars triangularis	False	n/a	n/a
+LE07-LE08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left pars triangularis	False	n/a	n/a
+LE08-LE09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left pars triangularis	False	n/a	n/a
+LE09-LE10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left pars triangularis	False	n/a	n/a
+LE10-LE11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LF01-LF02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left superior temporal	False	9.449	n/a
+LF02-LF03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left superior temporal	False	14.59	n/a
+LF03-LF04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left superior temporal	False	19.58	n/a
+LF04-LF05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left superior temporal	False	22.62	n/a
+LF05-LF06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LF06-LF07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LF07-LF08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LF08-LF09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LF09-LF10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LF10-LF11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LF11-LF12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LG01-LG02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left fusiform	False	33.94	n/a
+LG02-LG03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left fusiform	False	16.64	n/a
+LG03-LG04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left fusiform	False	3.018	n/a
+LG04-LG05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left inferior temporal	False	0.4725	n/a
+LG05-LG06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left inferior temporal	False	n/a	n/a
+LG06-LG07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left inferior temporal	False	n/a	n/a
+LG07-LG08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left middle temporal	False	0.157	n/a
+LG08-LG09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	left middle temporal	False	0.472	n/a
+LG09-LG10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LG10-LG11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+LG11-LG12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RA01-RA02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RA02-RA03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RA03-RA04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RA04-RA05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RA05-RA06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RA06-RA07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RA07-RA08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RA08-RA09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RA09-RA10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right middle temporal	False	22.89	n/a
+RA10-RA11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right middle temporal	False	12.99	n/a
+RA11-RA12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right middle temporal	False	3.989	n/a
+RB01-RB02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right parahippocampal	True	45.51	n/a
+RB02-RB03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right parahippocampal	True	39.48	n/a
+RB03-RB04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right parahippocampal	True	39.87	n/a
+RB04-RB05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right parahippocampal	True	40.95	n/a
+RB05-RB06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right fusiform	True	30.97	n/a
+RB06-RB07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RB07-RB08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RB08-RB09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RB09-RB10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RB10-RB11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right inferior temporal	False	0.105	n/a
+RB11-RB12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right middle temporal	False	0.0785	n/a
+RC01-RC02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right pars orbitalis	False	0.2885	n/a
+RC02-RC03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RC03-RC04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right superior temporal	False	3.123	n/a
+RC04-RC05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right superior temporal	False	5.984	n/a
+RC05-RC06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right superior temporal	False	7.034	n/a
+RC06-RC07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right superior temporal	False	7.848	n/a
+RC07-RC08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RC08-RC09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RC09-RC10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RC10-RC11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RC11-RC12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RD01-RD02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right lateral orbitofrontal	False	0.3145	n/a
+RD02-RD03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right lateral orbitofrontal	False	0.7345	n/a
+RD03-RD04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RD04-RD05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RD05-RD06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RD06-RD07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RD07-RD08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RD08-RD09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RD09-RD10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RD10-RD11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RD11-RD12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RE01-RE02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right rostral anterior cingulate	False	n/a	n/a
+RE02-RE03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right rostral anterior cingulate	False	0.21	n/a
+RE03-RE04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RE04-RE05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RE05-RE06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RE06-RE07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RE07-RE08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right pars triangularis	False	n/a	n/a
+RE08-RE09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right pars triangularis	False	n/a	n/a
+RE09-RE10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right pars triangularis	False	n/a	n/a
+RE10-RE11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right pars triangularis	False	0.0785	n/a
+RF01-RF02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right superior temporal	False	38.66	n/a
+RF02-RF03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right superior temporal	False	40.24	n/a
+RF03-RF04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RF04-RF05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right superior temporal	False	33.02	n/a
+RF05-RF06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right superior temporal	False	27.9	n/a
+RF06-RF07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right superior temporal	False	24.09	n/a
+RF07-RF08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RF08-RF09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RF09-RF10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RF10-RF11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RF11-RF12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RG01-RG02	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right lingual	False	0.236	n/a
+RG02-RG03	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right lingual	False	0.446	n/a
+RG03-RG04	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RG04-RG05	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RG05-RG06	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RG06-RG07	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right middle temporal	False	n/a	n/a
+RG07-RG08	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right middle temporal	False	n/a	n/a
+RG08-RG09	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right middle temporal	False	n/a	n/a
+RG09-RG10	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	right inferior parietal	False	n/a	n/a
+RG10-RG11	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a
+RG11-RG12	MISC	uV	n/a	n/a	204	good	bipolar intracranial derivation (ECoG or SEEG contact pair; electrode type not stated per channel in the source)	n/a	n/a	n/a	n/a

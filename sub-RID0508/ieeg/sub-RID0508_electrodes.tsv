@@ -1,0 +1,70 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LA01-LA02	-20.0	-5.5	-17.0	n/a	-15.69	16.289	-3.49	left amygdala
+LA02-LA03	-24.5	-7.0	-15.0	n/a	-20.364	14.425	-2.116	left amygdala
+LA03-LA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LA04-LA05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LA05-LA06	-37.0	-12.5	-10.0	n/a	-33.851	9.112	1.059	left insula
+LA06-LA07	-41.5	-14.5	-7.5	n/a	-38.517	7.49	2.509	left insula
+LA07-LA08	-46.5	-16.0	-4.0	n/a	-43.182	5.868	3.958	left superior temporal
+LA08-LA09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LA09-LA10	-58.0	-19.5	-1.0	n/a	-52.459	3.65	6.134	left superior temporal
+LA10-LA11	-63.0	-20.0	0.0	n/a	-57.116	2.27	7.66	left superior temporal
+LA11-LA12	-67.0	-20.0	2.0	n/a	-61.773	0.89	9.187	left superior temporal
+LB01-LB02	-30.0	-18.0	-12.5	n/a	-27.133	4.015	-2.971	left hippocampus
+LB02-LB03	-34.5	-20.5	-11.5	n/a	-31.543	1.957	-2.7	left hippocampus
+LB03-LB04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LB04-LB05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LB05-LB06	-48.5	-28.5	-7.5	n/a	-45.027	-4.207	-1.891	left middle temporal
+LB06-LB07	-53.5	-31.5	-6.5	n/a	-49.442	-6.173	-1.066	left middle temporal
+LB07-LB08	-58.0	-33.5	-5.0	n/a	-53.858	-8.139	-0.242	left middle temporal
+LB08-LB09	-62.0	-34.5	-2.5	n/a	-58.527	-10.095	0.578	left middle temporal
+LB09-LB10	-66.5	-35.5	-0.5	n/a	-63.196	-12.051	1.399	left middle temporal
+LB10-LB11	-71.0	-37.0	0.5	n/a	-67.606	-14.109	1.67	left middle temporal
+LB11-LB12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LC01-LC02	-35.0	-40.0	-4.5	n/a	-34.068	-16.834	-4.497	left hippocampus
+LC02-LC03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LC03-LC04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LC04-LC05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LC05-LC06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LC06-LC07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LC07-LC08	-58.5	-58.5	-6.0	n/a	-59.919	-30.189	-11.559	left middle temporal
+LC08-LC09	-63.5	-61.0	-6.0	n/a	-64.051	-32.291	-12.867	left middle temporal
+LC09-LC10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LC10-LC11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LC11-LC12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LD01-LD02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LD02-LD03	-62.5	-41.0	14.0	n/a	-60.762	-23.614	9.89	left superior temporal
+LD03-LD04	-67.5	-41.0	13.5	n/a	-65.564	-22.932	9.964	left superior temporal
+LE01-LE02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LE02-LE03	-65.0	-34.0	25.0	n/a	-63.145	-21.775	20.363	left supramarginal
+LE03-LE04	-69.5	-35.5	23.5	n/a	-68.204	-21.416	19.803	left supramarginal
+LF01-LF02	-36.0	0.0	10.0	n/a	-31.471	13.707	22.503	left insula
+LF02-LF03	-34.5	0.0	15.0	n/a	-30.081	12.385	27.372	left precentral
+LF03-LF04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF04-LF05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF05-LF06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF06-LF07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF07-LF08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF08-LF09	-30.0	9.0	46.0	n/a	-23.325	8.755	55.794	left caudal middle frontal
+LF09-LF10	-30.0	11.5	50.5	n/a	-22.661	8.432	60.956	left caudal middle frontal
+LF10-LF11	-28.5	14.5	55.5	n/a	-21.996	8.109	66.118	left caudal middle frontal
+LF11-LF12	-27.0	17.5	61.5	n/a	-21.317	7.937	70.804	left superior frontal
+LG01-LG02	-32.0	-42.5	-11.5	n/a	-30.16	-17.217	-11.32	left fusiform
+LG02-LG03	-35.5	-45.5	-8.0	n/a	-33.632	-20.735	-9.908	left fusiform
+LG03-LG04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG04-LG05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG05-LG06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG06-LG07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG07-LG08	-50.5	-60.5	6.5	n/a	-51.429	-36.795	-3.427	left middle temporal
+LG08-LG09	-54.0	-63.0	9.5	n/a	-55.133	-39.911	-2.419	left middle temporal
+LG11-LG12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH01-LH02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH02-LH03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH03-LH04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH04-LH05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH05-LH06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH06-LH07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH07-LH08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH08-LH09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH09-LH10	-50.5	33.0	7.5	n/a	-41.345	43.042	31.976	left pars triangularis
+LH10-LH11	-56.0	32.5	7.5	n/a	-46.458	42.376	32.141	left pars triangularis

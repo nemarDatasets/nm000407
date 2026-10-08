@@ -1,0 +1,85 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+RA01-RA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA02-RA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA03-RA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA04-RA05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA05-RA06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA06-RA07	17.5	13.0	65.5	n/a	16.6	5.185	60.037	right superior frontal
+RA07-RA08	18.5	14.5	71.0	n/a	17.932	4.229	64.429	right superior frontal
+RA08-RA09	20.0	16.0	77.5	n/a	19.019	3.501	68.905	right superior frontal
+RA11-RA12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB01-RB02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB02-RB03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB03-RB04	22.5	-2.0	48.5	n/a	22.216	-4.171	43.545	right superior frontal
+RB04-RB05	25.0	-3.5	55.0	n/a	24.533	-6.502	47.447	right superior frontal
+RB05-RB06	27.0	-4.5	62.0	n/a	26.604	-8.605	51.434	right superior frontal
+RB06-RB07	29.0	-5.0	67.0	n/a	28.662	-10.549	54.946	right superior frontal
+RB07-RB08	31.0	-5.5	71.5	n/a	30.722	-12.724	58.38	right superior frontal
+RB08-RB09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB09-RB10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB10-RB11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB11-RB12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC01-RC02	9.5	-9.0	41.0	n/a	11.634	-7.504	37.958	right posterior cingulate
+RC02-RC03	10.5	-8.5	49.0	n/a	12.496	-9.551	42.523	right superior frontal
+RC03-RC04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC04-RC05	11.5	-8.0	63.5	n/a	13.948	-12.867	50.867	right paracentral
+RC05-RC06	12.5	-9.0	70.5	n/a	14.823	-15.074	55.906	right paracentral
+RC06-RC07	13.0	-9.0	76.5	n/a	15.196	-16.896	60.56	right precentral
+RC07-RC08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC08-RC09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC09-RC10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC10-RC11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC11-RC12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD01-RD02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD02-RD03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD03-RD04	36.5	-11.5	42.5	n/a	32.435	-12.868	36.649	right precentral
+RD04-RD05	41.0	-10.5	45.0	n/a	36.643	-12.684	39.237	right precentral
+RD05-RD06	45.0	-9.0	48.0	n/a	40.848	-12.269	41.902	right precentral
+RD06-RD07	48.0	-8.0	52.0	n/a	45.067	-12.014	45.041	right precentral
+RD07-RD08	51.5	-8.0	56.0	n/a	49.043	-11.993	48.107	right precentral
+RD08-RD09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD09-RD10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD10-RD11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD11-RD12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE01-RE02	6.0	0.5	47.0	n/a	8.022	-1.727	43.693	right posterior cingulate
+RE02-RE03	12.0	0.0	47.5	n/a	13.149	-1.89	43.5	right superior frontal
+RE03-RE04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE04-RE05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE05-RE06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE06-RE07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE07-RE08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE08-RE09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE09-RE10	53.0	-3.5	44.0	n/a	47.311	-4.587	40.619	right precentral
+RE10-RE11	57.5	-4.5	43.5	n/a	52.183	-4.825	39.881	right precentral
+RE11-RE12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF01-RF02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF02-RF03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF03-RF04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF04-RF05	30.0	-22.5	58.5	n/a	27.848	-22.831	43.974	right precentral
+RF05-RF06	32.5	-22.5	65.0	n/a	30.155	-23.543	48.422	right precentral
+RF06-RF07	34.0	-21.0	70.5	n/a	32.449	-24.095	52.396	right precentral
+RF07-RF08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF08-RF09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF11-RF12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG01-RG02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG02-RG03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG03-RG04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG04-RG05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG05-RG06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG06-RG07	19.0	-41.0	72.0	n/a	22.332	-41.137	48.516	right postcentral
+RG07-RG08	19.5	-41.5	78.5	n/a	22.711	-44.116	52.781	right postcentral
+RG08-RG09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG09-RG10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG10-RG11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG11-RG12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH01-RH02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH02-RH03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH03-RH04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH04-RH05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH05-RH06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH06-RH07	41.5	-6.0	31.5	n/a	35.834	-4.165	29.988	right precentral
+RH07-RH08	46.5	-8.0	30.5	n/a	40.71	-5.329	28.937	right precentral
+RH08-RH09	51.0	-10.0	29.5	n/a	45.585	-6.261	27.965	right postcentral
+RH09-RH10	55.5	-12.0	29.0	n/a	50.205	-7.269	26.446	right postcentral
+RH10-RH11	60.0	-14.5	28.5	n/a	54.583	-8.743	24.777	right postcentral
+RH11-RH12	64.5	-17.0	28.0	n/a	59.217	-10.141	23.654	right supramarginal

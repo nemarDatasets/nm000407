@@ -1,0 +1,103 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LA01-LA02	-19.284	-1.174	-19.012	n/a	-24.384	47.607	29.406	left amygdala
+LA02-LA03	-24.385	-1.954	-19.876	n/a	-29.17	46.441	28.257	left amygdala
+LA03-LA04	-29.516	-2.981	-20.808	n/a	-33.94	45.051	27.013	left amygdala
+LB01-LB02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LB02-LB03	-37.055	-19.766	-27.973	n/a	-38.179	29.636	18.197	left fusiform
+LB03-LB04	-41.83	-22.164	-28.666	n/a	-42.397	26.952	16.96	left fusiform
+LC01-LC02	-55.789	-26.801	-11.514	n/a	-56.19	17.952	29.121	left middle temporal
+LC02-LC03	-58.628	-22.714	-12.867	n/a	-59.527	21.719	28.47	left middle temporal
+LC03-LC04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LD01-LD02	-53.818	-6.162	-12.573	n/a	-57.517	37.817	31.549	left superior temporal
+LD02-LD03	-58.381	-5.122	-10.46	n/a	-62.238	37.901	33.106	left superior temporal
+LD03-LD04	-62.915	-3.835	-8.279	n/a	-66.975	38.21	34.758	left superior temporal
+LE01-LE02	-50.234	-39.692	4.082	n/a	-49.607	3.678	40.055	left superior temporal
+LE02-LE03	-55.336	-38.67	4.954	n/a	-54.779	3.905	40.575	left superior temporal
+LE03-LE04	-60.22	-37.912	5.752	n/a	-59.692	3.919	41.011	left superior temporal
+LF01-LF02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF02-LF03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF03-LF04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF04-LF05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF05-LF06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF06-LF07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF07-LF08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG01-LG02	-43.646	-46.027	30.144	n/a	-43.659	-6.149	60.469	left supramarginal
+LG02-LG03	-48.784	-45.792	32.648	n/a	-48.833	-6.958	62.18	left supramarginal
+LG03-LG04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH01-LH02	-35.54	-29.819	8.757	n/a	-37.168	13.837	46.285	left transverse temporal
+LH02-LH03	-35.445	-30.448	14.139	n/a	-37.278	12.303	50.521	left insula
+LH03-LH04	-35.554	-31.006	20.774	n/a	-37.669	10.591	55.762	left insula
+LI01-LI02	-39.713	3.63	-2.368	n/a	-45.949	46.855	42.173	left insula
+LI10-LI11	-38.896	14.154	52.405	n/a	-49.928	47.178	87.858	left caudal middle frontal
+LI11-LI12	-38.598	15.258	58.268	n/a	-50.145	47.215	92.759	left caudal middle frontal
+LI02-LI03	-39.342	5.034	4.812	n/a	-46.218	46.95	48.184	left insula
+LI03-LI04	-39.006	6.288	11.334	n/a	-46.461	47.016	53.639	left pars opercularis
+LI04-LI05	-38.708	7.39	17.198	n/a	-46.678	47.052	58.54	left pars opercularis
+LI05-LI06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LI06-LI07	-38.359	9.615	28.927	n/a	-47.355	47.114	68.331	left caudal middle frontal
+LI07-LI08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LI08-LI09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LI09-LI10	-38.948	13.033	46.538	n/a	-49.468	47.153	82.968	left caudal middle frontal
+LJ01-LJ02	-52.952	6.661	2.714	n/a	-59.589	47.297	45.85	left pars opercularis
+LJ02-LJ03	-56.387	5.886	7.417	n/a	-63.07	45.342	49.286	left precentral
+LJ03-LJ04	-59.822	5.11	12.12	n/a	-66.55	43.387	52.723	left precentral
+RA01-RA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA02-RA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA03-RA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB01-RB02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB02-RB03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB03-RB04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC01-RC02	30.471	-2.124	-4.166	n/a	23.293	49.776	44.465	right putamen
+RC02-RC03	30.004	-1.312	2.229	n/a	22.35	49.357	49.699	right putamen
+RD01-RD02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD10-RD11	57.579	-44.457	29.941	n/a	54.493	6.943	67.203	right supramarginal
+RD02-RD03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD03-RD04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD04-RD05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD05-RD06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD06-RD07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD07-RD08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD08-RD09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD09-RD10	52.95	-45.618	29.593	n/a	50.2	5.382	66.44	right supramarginal
+RE01-RE02	47.904	-29.244	10.026	n/a	43.778	23.698	52.88	right transverse temporal
+RE02-RE03	52.454	-26.483	10.2	n/a	47.748	26.79	53.741	right transverse temporal
+RE03-RE04	56.972	-23.969	10.306	n/a	51.733	29.657	54.507	right superior temporal
+LK01-LK02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LK02-LK03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LK03-LK04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LK04-LK05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LK05-LK06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LK06-LK07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LK07-LK08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LL01-LL02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LL02-LL03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LL03-LL04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LL04-LL05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LL05-LL06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LL06-LL07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LL07-LL08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM01-LM02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM10-LM11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM11-LM12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM02-LM03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM03-LM04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM04-LM05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM05-LM06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM06-LM07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM07-LM08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM08-LM09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LM09-LM10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LN01-LN02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LN02-LN03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LN03-LN04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LN04-LN05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LN05-LN06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LN06-LN07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LN07-LN08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LO01-LO02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LO02-LO03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LO03-LO04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LO04-LO05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LO05-LO06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LO06-LO07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LO07-LO08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

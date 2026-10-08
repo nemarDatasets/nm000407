@@ -1,0 +1,47 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LA01-LA02	-20.5	-12.5	-26.0	n/a	-18.591	21.628	-27.908	left entorhinal
+LA02-LA03	-25.5	-13.0	-27.0	n/a	-23.407	21.616	-27.616	left hippocampus
+LA03-LA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LAT01-LAT02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LAT02-LAT03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LAT03-LAT04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF01-LF02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LF02-LF03	-65.5	-28.5	42.5	n/a	-58.045	-9.365	25.686	left supramarginal
+LF03-LF04	-68.0	-28.0	30.0	n/a	-60.802	-5.795	16.671	left supramarginal
+LF04-LF05	-67.5	-27.5	19.5	n/a	-61.961	-2.265	7.719	left supramarginal
+LF05-LF06	-67.0	-26.0	9.0	n/a	-62.322	1.246	-1.202	left superior temporal
+LH01-LH02	-23.5	-19.0	-28.0	n/a	-22.332	16.445	-31.028	left entorhinal
+LH02-LH03	-28.5	-18.5	-28.0	n/a	-27.166	16.562	-30.184	left parahippocampal
+LH03-LH04	-33.5	-18.0	-27.5	n/a	-32.001	16.678	-29.34	left parahippocampal
+LMT01-LMT02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LMT02-LMT03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LMT03-LMT04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LP03-LP04	-62.0	-62.5	22.5	n/a	-57.747	-37.91	0.416	left inferior parietal
+LP04-LP05	-65.5	-56.0	14.0	n/a	-60.825	-29.448	-4.191	left superior temporal
+LP05-LP06	-67.0	-49.5	6.0	n/a	-62.298	-20.51	-8.597	left superior temporal
+LPT01-LPT02	-32.0	-60.0	-21.5	n/a	-30.354	-25.235	-29.634	left inferior parietal
+LPT02-LPT03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LPT03-LPT04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA01-RA02	15.5	-13.0	-24.5	n/a	12.309	19.966	-27.443	right entorhinal
+RA02-RA03	20.5	-13.5	-25.5	n/a	17.147	20.106	-28.218	right entorhinal
+RA03-RA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RAT01-RAT02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RAT02-RAT03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RAT03-RAT04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RDNET01-RDNET02	28.0	-4.5	-48.5	n/a	22.928	31.862	-45.523	right inferior temporal
+RDNET02-RDNET03	32.5	-5.5	-49.0	n/a	27.726	30.587	-46.161	right inferior temporal
+RDNET03-RDNET04	37.5	-6.0	-49.0	n/a	32.505	29.439	-46.248	right inferior temporal
+RF01-RF02	53.0	31.0	26.0	n/a	48.636	47.419	22.55	right rostral middle frontal
+RF02-RF03	58.5	25.0	19.0	n/a	53.074	42.433	15.197	right pars opercularis
+RF03-RF04	59.5	17.5	11.5	n/a	55.642	36.978	7.633	right pars opercularis
+RF04-RF05	60.0	8.5	4.5	n/a	57.429	31.415	-0.515	right precentral
+RF05-RF06	61.5	0.0	-2.0	n/a	58.414	25.614	-8.764	right precentral
+RH01-RH02	26.5	-19.0	-29.5	n/a	23.106	15.335	-33.369	right parahippocampal
+RH02-RH03	31.0	-18.5	-28.0	n/a	27.836	15.086	-31.662	right parahippocampal
+RH03-RH04	35.5	-18.0	-26.0	n/a	32.562	14.579	-30.025	right parahippocampal
+RMT01-RMT02	23.5	-33.0	-24.0	n/a	20.968	-1.241	-30.145	right putamen
+RMT02-RMT03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RMT03-RMT04	41.5	-26.5	-32.5	n/a	38.463	5.689	-36.285	right superior temporal
+RPT01-RPT02	53.0	-62.0	-20.5	n/a	51.921	-29.82	-34.314	right inferior parietal
+RPT02-RPT03	56.0	-53.5	-25.0	n/a	53.61	-20.449	-37.42	right middle temporal
+RPT03-RPT04	57.5	-44.0	-29.0	n/a	54.444	-10.673	-38.902	right middle temporal

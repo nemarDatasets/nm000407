@@ -1,0 +1,85 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LST01-LST02	-56.0	-24.0	-33.5	n/a	-38.842	0.978	-40.196	left inferior temporal
+LST02-LST03	-64.0	-21.0	-31.5	n/a	-46.511	3.824	-38.121	left inferior temporal
+LST03-LST04	-67.0	-17.0	-23.0	n/a	-49.956	6.385	-30.565	left middle temporal
+MST01-MST02	12.5	-73.5	-13.5	n/a	19.826	-39.809	-34.403	right lingual
+MST02-MST03	23.0	-68.0	-17.0	n/a	28.972	-36.294	-35.446	right lingual
+MST03-MST04	32.5	-62.0	-21.0	n/a	37.911	-32.575	-36.454	right fusiform
+OC03-OC04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+OC04-OC05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+OC05-OC06	5.5	-34.0	73.0	n/a	13.716	-27.402	47.782	right paracentral
+PST01-PST02	32.0	-89.5	18.0	n/a	35.492	-60.227	-8.045	right lateral occipital
+PST02-PST03	41.0	-83.0	17.5	n/a	44.035	-55.93	-7.432	right inferior parietal
+PST03-PST04	48.5	-74.5	16.5	n/a	51.33	-49.497	-6.961	right inferior parietal
+PST04-PST05	56.5	-64.0	15.0	n/a	57.388	-41.707	-5.745	right inferior parietal
+PST05-PST06	64.5	-54.0	12.5	n/a	61.779	-33.217	-4.901	right middle temporal
+RG01-RG02	22.5	44.5	-19.5	n/a	32.324	59.358	-9.582	right lateral orbitofrontal
+RG02-RG03	33.5	45.5	-17.0	n/a	41.522	57.586	-5.416	right lateral orbitofrontal
+RG03-RG04	42.5	45.5	-12.0	n/a	49.272	54.628	-0.417	right pars orbitalis
+RG04-RG05	48.0	43.0	-2.5	n/a	53.912	49.583	5.795	right pars triangularis
+RG05-RG06	49.0	36.0	7.5	n/a	54.801	42.287	11.677	right pars triangularis
+RG06-RG07	48.0	28.0	16.5	n/a	53.607	34.172	17.448	right pars opercularis
+RG07-RG08	47.0	21.0	28.0	n/a	52.212	26.387	23.782	right rostral middle frontal
+RG08-RG09	31.0	38.5	7.0	n/a	39.391	45.589	9.861	right lateral orbitofrontal
+RG09-RG10	21.5	59.5	-18.5	n/a	31.971	67.696	-5.163	right lateral orbitofrontal
+RG10-RG11	31.5	58.5	-13.0	n/a	40.139	65.353	-0.066	right lateral orbitofrontal
+RG11-RG12	40.0	57.0	-4.5	n/a	46.655	61.537	6.326	right rostral middle frontal
+RG12-RG13	44.0	52.5	5.5	n/a	50.258	55.386	12.874	right rostral middle frontal
+RG13-RG14	43.5	45.0	14.5	n/a	50.314	47.885	18.731	right rostral middle frontal
+RG14-RG15	42.5	37.0	23.5	n/a	48.705	40.182	24.575	right rostral middle frontal
+RG15-RG16	41.0	29.0	33.5	n/a	46.881	31.944	29.825	right rostral middle frontal
+RG16-RG17	49.5	9.0	-6.5	n/a	51.492	22.449	-2.198	right pars opercularis
+RG17-RG18	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG18-RG19	66.0	-3.0	-34.0	n/a	58.13	16.049	-21.065	right transverse temporal
+RG19-RG20	67.0	-0.5	-19.0	n/a	59.907	14.831	-11.15	right superior temporal
+RG20-RG21	63.5	1.0	-2.5	n/a	61.681	12.997	-1.337	right precentral
+RG21-RG22	59.0	1.5	11.5	n/a	61.37	11.247	8.007	right precentral
+RG22-RG23	56.5	0.5	23.5	n/a	59.382	9.252	16.316	right precentral
+RG23-RG24	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG24-RG25	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG25-RG26	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG26-RG27	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG27-RG28	60.5	8.0	-20.5	n/a	57.839	23.698	-11.186	right pars opercularis
+RG28-RG29	57.5	10.0	-3.5	n/a	59.621	22.398	-0.778	right pars opercularis
+RG29-RG30	54.5	12.0	11.5	n/a	59.107	20.567	9.062	right pars opercularis
+RG30-RG31	52.0	11.5	24.5	n/a	56.917	18.491	17.866	right pars opercularis
+RG31-RG32	49.0	8.5	36.0	n/a	53.061	15.802	26.588	right precentral
+RG32-RG33	52.5	-3.5	-5.0	n/a	53.337	12.718	-3.316	right precentral
+RG33-RG34	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG34-RG35	68.0	-11.5	-34.5	n/a	59.755	7.794	-23.458	right superior temporal
+RG35-RG36	71.5	-9.0	-20.5	n/a	62.148	6.246	-14.111	right superior temporal
+RG36-RG37	69.5	-8.5	-4.5	n/a	63.298	4.208	-4.324	right superior temporal
+RG37-RG38	64.0	-10.5	12.5	n/a	62.78	1.351	5.346	right postcentral
+RG38-RG39	59.5	-12.0	26.5	n/a	60.592	-1.833	14.475	right postcentral
+RG39-RG40	56.5	-13.5	37.5	n/a	57.149	-5.549	23.023	right postcentral
+RG40-RG41	56.0	-9.5	-4.5	n/a	54.362	6.478	-3.849	right precentral
+RG41-RG42	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG42-RG43	65.5	-2.5	-35.5	n/a	57.711	16.747	-21.452	right superior temporal
+RG43-RG44	69.0	-2.0	-21.0	n/a	61.758	14.046	-12.821	right superior temporal
+RG44-RG45	66.0	-0.5	-5.0	n/a	62.909	12.418	-2.967	right precentral
+RG45-RG46	60.5	0.5	10.5	n/a	61.984	10.301	7.337	right precentral
+RG46-RG47	55.5	-1.0	24.5	n/a	58.763	7.243	17.005	right precentral
+RG47-RG48	52.0	-4.0	36.5	n/a	54.071	3.529	25.568	right precentral
+RG48-RG49	47.0	-26.5	6.0	n/a	49.97	-9.109	-3.836	right precentral
+RG49-RG50	47.0	-48.5	-29.5	n/a	52.487	-20.983	-36.735	right fusiform
+RG50-RG51	54.5	-48.5	-24.5	n/a	59.819	-22.833	-32.054	right inferior temporal
+RG51-RG52	60.5	-47.0	-14.0	n/a	63.456	-23.686	-23.114	right inferior temporal
+RG52-RG53	65.5	-45.5	-1.0	n/a	63.988	-23.876	-13.015	right middle temporal
+RG53-RG54	67.5	-43.5	12.0	n/a	63.894	-24.682	-3.012	right middle temporal
+RG54-RG55	64.5	-39.0	24.5	n/a	63.384	-25.281	7.031	right supramarginal
+RG55-RG56	61.0	-36.0	36.0	n/a	61.413	-25.796	16.597	right supramarginal
+RG56-RG57	53.0	-37.5	3.0	n/a	55.104	-18.275	-8.445	right supramarginal
+RG57-RG58	51.5	-38.5	-34.0	n/a	54.79	-11.301	-36.685	right inferior temporal
+RG58-RG59	60.5	-37.0	-28.5	n/a	62.129	-12.822	-31.444	right inferior temporal
+RG59-RG60	64.5	-36.0	-17.5	n/a	65.141	-14.085	-22.564	right inferior temporal
+RG60-RG61	66.5	-35.0	-4.5	n/a	65.254	-15.096	-12.596	right middle temporal
+RG61-RG62	68.0	-32.0	9.0	n/a	65.369	-15.491	-2.527	right middle temporal
+RG62-RG63	65.5	-28.0	21.5	n/a	64.856	-15.598	7.09	right supramarginal
+RG63-RG64	60.5	-26.0	33.0	n/a	61.632	-15.825	16.211	right supramarginal
+RH01-RH02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH02-RH03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH03-RH04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH04-RH05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH05-RH06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH06-RH07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH07-RH08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

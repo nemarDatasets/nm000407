@@ -1,0 +1,116 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LAT01-LAT02	-27.0	-2.0	-47.0	n/a	-16.055	22.667	-39.351	left inferior temporal
+LAT02-LAT03	-33.5	-8.5	-49.0	n/a	-22.716	17.198	-42.482	left inferior temporal
+LAT03-LAT04	-42.0	-13.0	-46.5	n/a	-31.013	13.407	-40.581	left inferior temporal
+LDA01-LDA02	-25.0	-7.5	-33.0	n/a	-16.684	16.584	-28.093	left entorhinal
+LDA02-LDA03	-29.5	-8.5	-31.5	n/a	-21.568	15.462	-28.286	left entorhinal
+LDA03-LDA04	-35.0	-9.0	-30.5	n/a	-26.461	14.565	-28.417	left fusiform
+LDH01-LDH02	-28.5	-21.0	-26.5	n/a	-21.446	4.269	-24.667	left parahippocampal
+LDH02-LDH03	-34.0	-21.0	-26.0	n/a	-26.328	4.182	-25.089	left parahippocampal
+LDH03-LDH04	-40.0	-21.0	-26.0	n/a	-31.443	4.09	-25.531	left fusiform
+LPT03-LPT04	-52.0	-25.5	-32.0	n/a	-40.958	0.954	-31.362	left inferior temporal
+RDA01-RDA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RDA02-RDA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RDA03-RDA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RDH01-RDH02	37.5	-18.0	-26.0	n/a	32.061	-0.256	-24.722	right fusiform
+RDH02-RDH03	43.0	-18.0	-26.5	n/a	36.758	-1.296	-24.634	right fusiform
+RDH03-RDH04	48.5	-19.0	-27.0	n/a	41.426	-2.696	-24.129	right inferior temporal
+RMF01-RMF02	41.0	55.5	-11.5	n/a	38.915	61.271	5.228	right rostral middle frontal
+RMF02-RMF03	47.0	50.5	-2.5	n/a	42.791	54.866	10.507	right rostral middle frontal
+RMF03-RMF04	49.5	45.0	8.5	n/a	43.731	47.643	17.401	right rostral middle frontal
+RMF04-RMF05	49.5	38.5	19.5	n/a	42.811	40.387	24.134	right pars triangularis
+RMF05-RMF06	46.0	31.0	30.0	n/a	39.671	32.687	29.518	right rostral middle frontal
+RP01-RP02	64.5	-55.0	5.0	n/a	50.419	-37.966	-1.581	right middle temporal
+RP02-RP03	66.5	-44.5	12.0	n/a	52.547	-30.691	4.82	right superior temporal
+RP03-RP04	67.5	-34.5	18.0	n/a	54.201	-23.2	11.243	right superior temporal
+RP04-RP05	67.5	-24.5	23.5	n/a	54.49	-15.374	17.129	right supramarginal
+RP05-RP06	66.0	-14.5	29.5	n/a	53.132	-7.127	23.0	right supramarginal
+RP06-RP07	62.5	-6.5	35.0	n/a	50.427	1.005	28.207	right postcentral
+RP07-RP08	55.5	1.0	40.0	n/a	45.969	8.702	32.107	right precentral
+RPF01-RPF02	63.5	-0.5	-8.5	n/a	53.224	8.931	-5.808	right superior temporal
+RPF02-RPF03	62.5	5.0	4.0	n/a	52.355	12.599	3.498	right superior temporal
+RPF03-RPF04	61.5	9.0	15.0	n/a	51.969	15.827	12.719	right precentral
+RPF04-RPF05	57.5	13.5	26.0	n/a	49.5	18.793	21.697	right precentral
+RPF05-RPF06	51.5	18.0	35.0	n/a	44.541	21.175	29.785	right pars opercularis
+RSF01-RSF02	12.0	69.0	11.5	n/a	14.959	73.65	25.023	right superior frontal
+RSF02-RSF03	21.0	66.0	18.5	n/a	21.189	67.647	30.086	right superior frontal
+RSF03-RSF04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RSF04-RSF05	33.5	51.5	29.5	n/a	29.868	51.302	36.071	right rostral middle frontal
+RSF05-RSF06	36.5	41.5	34.0	n/a	31.639	41.532	36.579	right rostral middle frontal
+LAST01-LAST02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LAST02-LAST03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LAST03-LAST04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LPST01-LPST02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LPST02-LPST03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LPST03-LPST04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RAST01-RAST02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RAST02-RAST03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RAST03-RAST04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG01-RG02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG10-RG11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG11-RG12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG12-RG13	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG13-RG14	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG14-RG15	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG15-RG16	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG16-RG17	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG17-RG18	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG18-RG19	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG19-RG20	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG02-RG03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG20-RG21	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG21-RG22	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG22-RG23	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG23-RG24	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG24-RG25	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG25-RG26	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG26-RG27	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG27-RG28	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG28-RG29	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG29-RG30	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG03-RG04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG30-RG31	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG31-RG32	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG32-RG33	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG33-RG34	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG34-RG35	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG35-RG36	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG36-RG37	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG37-RG38	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG38-RG39	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG39-RG40	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG04-RG05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG40-RG41	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG41-RG42	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG42-RG43	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG43-RG44	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG44-RG45	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG45-RG46	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG46-RG47	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG47-RG48	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG05-RG06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG06-RG07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG07-RG08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG08-RG09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG09-RG10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RMST01-RMST02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RMST02-RMST03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RMST03-RMST04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RO01-RO02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RO02-RO03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RO03-RO04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RO04-RO05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RO05-RO06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+ROF01-ROF02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+ROF02-ROF03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+ROF03-ROF04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+ROF04-ROF05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+ROF05-ROF06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPST01-RPST02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPST02-RPST03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPST03-RPST04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RSP01-RSP02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RSP02-RSP03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RSP03-RSP04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RSP04-RSP05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RSP05-RSP06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

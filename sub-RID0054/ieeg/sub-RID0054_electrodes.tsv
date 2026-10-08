@@ -1,0 +1,83 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LF01-LF02	-4.5	60.5	-18.5	n/a	-0.793	66.665	18.535	left medial orbitofrontal
+LF02-LF03	-10.0	67.5	-11.5	n/a	-5.281	73.271	24.407	left medial orbitofrontal
+LF03-LF04	-17.0	70.5	-3.0	n/a	-11.334	77.073	31.437	left superior frontal
+LF04-LF05	-23.5	71.5	6.0	n/a	-17.015	77.971	39.257	left superior frontal
+LF05-LF06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG01-LG02	-14.5	44.5	51.5	n/a	-6.425	55.975	80.329	left superior frontal
+LG02-LG03	-19.0	35.5	56.0	n/a	-10.592	47.943	85.18	left superior frontal
+LG03-LG04	-22.0	27.0	60.5	n/a	-13.873	39.837	89.339	left caudal middle frontal
+LG04-LG05	-25.0	17.5	64.5	n/a	-16.21	30.78	92.522	left caudal middle frontal
+LG05-LG06	-28.0	8.0	67.0	n/a	-17.901	21.69	95.05	left caudal middle frontal
+LG06-LG07	-29.5	-2.0	68.5	n/a	-19.591	12.6	97.578	left superior frontal
+LG07-LG08	-31.0	-13.0	69.5	n/a	-21.658	2.394	98.921	left precentral
+LG08-LG09	-26.5	16.0	56.0	n/a	-18.018	29.132	85.941	left caudal middle frontal
+LG09-LG10	-23.0	46.0	44.5	n/a	-15.507	57.324	75.42	left superior frontal
+LG10-LG11	-27.5	36.5	49.5	n/a	-19.464	49.019	80.309	left rostral middle frontal
+LG11-LG12	-31.5	28.0	54.0	n/a	-22.421	40.226	84.073	left rostral middle frontal
+LG12-LG13	-36.0	19.0	58.5	n/a	-24.856	31.029	86.787	left caudal middle frontal
+LG13-LG14	-39.5	8.0	61.0	n/a	-27.388	21.691	89.031	left caudal middle frontal
+LG14-LG15	-40.5	-3.5	62.0	n/a	-29.374	12.179	91.746	left caudal middle frontal
+LG15-LG16	-43.0	-14.5	63.0	n/a	-30.684	2.866	93.729	left precentral
+LG16-LG17	-37.0	16.5	49.0	n/a	-26.509	29.984	80.526	left caudal middle frontal
+LG17-LG18	-31.5	48.5	37.5	n/a	-23.744	57.581	69.065	left rostral middle frontal
+LG18-LG19	-36.0	39.5	42.5	n/a	-27.024	49.475	73.224	left rostral middle frontal
+LG19-LG20	-40.0	29.5	47.5	n/a	-29.561	40.136	77.064	left rostral middle frontal
+LG20-LG21	-44.0	19.0	52.0	n/a	-31.956	30.615	80.398	left caudal middle frontal
+LG21-LG22	-46.5	7.5	54.5	n/a	-34.362	21.65	83.037	left caudal middle frontal
+LG22-LG23	-48.0	-3.5	55.5	n/a	-36.894	12.312	85.28	left caudal middle frontal
+LG23-LG24	-50.5	-13.5	56.0	n/a	-38.949	2.892	87.45	left postcentral
+LG24-LG25	-44.5	17.5	42.0	n/a	-34.115	29.422	74.286	left postcentral
+LG25-LG26	-38.0	48.5	30.5	n/a	-30.043	56.399	62.209	left rostral middle frontal
+LG26-LG27	-41.5	38.0	35.0	n/a	-33.142	47.788	66.48	left rostral middle frontal
+LG27-LG28	-46.0	27.5	38.5	n/a	-36.406	39.128	69.737	left rostral middle frontal
+LG28-LG29	-49.5	17.0	42.0	n/a	-38.812	30.162	72.375	left rostral middle frontal
+LG29-LG30	-52.0	6.5	44.5	n/a	-41.179	20.873	75.634	left rostral middle frontal
+LG30-LG31	-54.0	-4.0	47.0	n/a	-44.023	11.667	78.967	left precentral
+LG31-LG32	-56.5	-14.0	48.5	n/a	-46.668	2.743	81.642	left precentral
+LG32-LG33	-50.5	17.0	33.5	n/a	-41.425	29.282	67.859	left rostral middle frontal
+LG33-LG34	-45.0	48.0	21.0	n/a	-36.564	56.044	54.619	left rostral middle frontal
+LG34-LG35	-48.5	38.0	24.5	n/a	-39.828	47.384	57.875	left rostral middle frontal
+LG35-LG36	-51.5	27.5	28.5	n/a	-42.194	38.096	61.134	left rostral middle frontal
+LG36-LG37	-54.5	17.0	32.0	n/a	-44.532	29.038	64.318	left rostral middle frontal
+LG37-LG38	-57.5	7.0	34.0	n/a	-47.08	20.254	67.463	left precentral
+LG38-LG39	-60.0	-3.5	37.0	n/a	-50.066	11.23	71.303	left precentral
+LG39-LG40	-62.0	-14.5	39.5	n/a	-52.643	2.214	74.524	left precentral
+LG40-LG41	-55.0	15.5	24.0	n/a	-46.19	27.993	59.653	left pars opercularis
+LG41-LG42	-49.0	46.0	10.0	n/a	-41.102	53.928	45.55	left rostral middle frontal
+LG42-LG43	-53.0	37.0	13.5	n/a	-44.366	45.268	48.806	left pars triangularis
+LG43-LG44	-56.5	27.0	17.5	n/a	-46.846	36.393	52.497	left pars triangularis
+LG44-LG45	-59.5	15.5	21.0	n/a	-49.451	27.146	55.792	left pars opercularis
+LG45-LG46	-62.0	4.5	23.0	n/a	-51.915	17.717	58.581	left precentral
+LG46-LG47	-64.0	-5.5	26.5	n/a	-54.394	8.841	62.272	left precentral
+LG47-LG48	-66.0	-15.0	30.0	n/a	-57.294	0.512	65.886	left postcentral
+LG48-LG49	-57.5	14.0	13.5	n/a	-49.887	26.124	50.868	left pars opercularis
+LG49-LG50	-50.5	43.5	-2.5	n/a	-42.747	51.547	35.962	left pars triangularis
+LG50-LG51	-55.0	34.5	1.0	n/a	-46.069	42.424	39.368	left pars triangularis
+LG51-LG52	-58.0	24.0	5.5	n/a	-48.913	33.218	42.701	left pars triangularis
+LG52-LG53	-61.0	13.5	10.0	n/a	-51.841	24.657	46.391	left pars opercularis
+LG53-LG54	-63.5	3.0	13.5	n/a	-54.35	15.549	50.156	left precentral
+LG54-LG55	-65.0	-8.0	16.5	n/a	-56.477	6.219	53.378	left precentral
+LG55-LG56	-66.0	-18.0	19.5	n/a	-57.354	-2.855	56.265	left postcentral
+LG56-LG57	-58.5	11.5	3.5	n/a	-49.975	22.526	41.322	left pars opercularis
+LG57-LG58	-51.5	40.5	-13.0	n/a	-44.029	48.156	26.6	left pars orbitalis
+LG58-LG59	-52.5	30.5	-10.0	n/a	-45.076	39.031	30.069	left pars orbitalis
+LG59-LG60	-54.0	20.5	-4.5	n/a	-46.63	29.758	33.687	left pars triangularis
+LG60-LG61	-58.0	10.5	0.0	n/a	-50.764	20.62	36.735	left pars opercularis
+LG61-LG62	-61.5	0.0	2.0	n/a	-54.393	11.63	39.633	left superior temporal
+LG62-LG63	-64.0	-11.0	6.0	n/a	-56.424	2.439	43.325	left superior temporal
+LG63-LG64	-66.0	-21.0	11.0	n/a	-57.88	-6.693	47.413	left superior temporal
+LIH01-LIH02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LIH02-LIH03	-2.0	3.5	49.0	n/a	5.707	19.028	78.204	left superior frontal
+LIH03-LIH04	-3.0	14.5	52.5	n/a	6.007	28.826	80.539	left superior frontal
+LIH04-LIH05	-2.5	25.0	55.0	n/a	5.704	38.335	82.553	left superior frontal
+LIH05-LIH06	-4.5	34.5	57.0	n/a	3.212	47.201	84.147	left superior frontal
+LST01-LST02	-32.5	-14.0	-39.5	n/a	-32.079	-3.468	-0.895	left fusiform
+LST02-LST03	-44.5	-15.5	-42.5	n/a	-41.967	-4.588	-0.115	left inferior temporal
+LST03-LST04	-55.5	-15.0	-40.5	n/a	-50.936	-3.429	4.051	left inferior temporal
+LST04-LST05	-63.5	-12.5	-33.0	n/a	-57.623	-1.487	10.703	left middle temporal
+LST05-LST06	-67.0	-11.0	-22.0	n/a	-60.778	0.153	19.376	left middle temporal
+RFR01-RFR02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RFR02-RFR03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RFR03-RFR04	20.5	56.0	40.5	n/a	28.51	64.344	69.024	right superior frontal
+X03-X04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

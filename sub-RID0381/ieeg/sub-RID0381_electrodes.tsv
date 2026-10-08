@@ -1,0 +1,95 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LA01-LA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LA02-LA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LA03-LA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LA04-LA05	-36.5	-14.5	-9.0	n/a	-32.03	-13.924	-2.123	left insula
+LA05-LA06	-42.5	-15.5	-9.5	n/a	-36.823	-15.628	-2.595	left insula
+LA06-LA07	-49.0	-16.5	-10.0	n/a	-41.617	-17.332	-3.067	left superior temporal
+LA07-LA08	-54.5	-18.0	-11.0	n/a	-46.162	-19.259	-3.086	left middle temporal
+RA01-RA02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA02-RA03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA03-RA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA04-RA05	16.0	-8.0	-24.5	n/a	14.46	-3.803	-13.195	right hippocampus
+RA05-RA06	20.5	-10.5	-25.0	n/a	18.824	-6.252	-13.867	right hippocampus
+RA06-RA07	25.5	-13.5	-24.5	n/a	23.178	-8.942	-14.1	right hippocampus
+RA07-RA08	30.0	-15.5	-23.0	n/a	27.509	-11.406	-14.21	right hippocampus
+RB01-RB02	20.5	-16.5	-29.5	n/a	18.698	-12.402	-17.807	right parahippocampal
+RB02-RB03	23.0	-21.0	-26.5	n/a	21.221	-16.641	-16.08	right parahippocampal
+RB03-RB04	24.5	-24.5	-24.0	n/a	23.496	-20.658	-14.807	right parahippocampal
+RB04-RB05	26.5	-27.5	-21.5	n/a	26.006	-24.431	-13.394	right parahippocampal
+RB05-RB06	29.5	-31.5	-19.0	n/a	28.516	-28.203	-11.982	right fusiform
+RB06-RB07	32.5	-36.5	-17.0	n/a	31.048	-32.202	-10.694	right fusiform
+RB07-RB08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC01-RC02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC02-RC03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC03-RC04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC04-RC05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC05-RC06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC06-RC07	53.0	-45.0	-7.5	n/a	46.954	-39.079	-3.833	right middle temporal
+RC07-RC08	57.5	-47.0	-8.5	n/a	51.475	-40.846	-3.557	right middle temporal
+RD01-RD02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD10-RD11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD02-RD03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD03-RD04	32.5	11.0	3.5	n/a	28.656	11.682	9.864	right insula
+RD04-RD05	31.0	12.5	9.5	n/a	28.081	11.767	15.029	right insula
+RD05-RD06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD06-RD07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD07-RD08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD08-RD09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD09-RD10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF01-RF02	5.5	13.5	28.0	n/a	4.449	7.468	32.662	right caudal anterior cingulate
+RF10-RF11	56.0	8.5	27.5	n/a	48.954	6.159	32.96	right precentral
+RF02-RF03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF03-RF04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF04-RF05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF05-RF06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF06-RF07	32.0	13.5	28.0	n/a	29.187	5.933	33.526	right caudal middle frontal
+RF07-RF08	38.0	13.5	28.0	n/a	34.129	5.813	33.573	right caudal middle frontal
+RF08-RF09	44.5	12.0	27.0	n/a	39.082	5.933	33.182	right precentral
+RF09-RF10	50.5	10.0	26.5	n/a	44.034	6.053	32.79	right precentral
+RG01-RG02	6.5	34.5	33.0	n/a	4.366	22.548	38.638	right superior frontal
+RG02-RG03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG03-RG04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG04-RG05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG05-RG06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG06-RG07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG07-RG08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH01-RH02	5.0	35.5	-4.5	n/a	2.923	33.375	11.464	right rostral anterior cingulate
+RH02-RH03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH03-RH04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH04-RH05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH05-RH06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH06-RH07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH07-RH08	36.0	38.0	14.5	n/a	29.12	33.759	24.816	right rostral middle frontal
+RI01-RI02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI02-RI03	11.5	54.5	-3.0	n/a	9.472	51.094	12.194	right superior frontal
+RI03-RI04	13.5	52.5	2.0	n/a	10.984	48.826	15.548	right superior frontal
+RI04-RI05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI05-RI06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI06-RI07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI07-RI08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ01-RJ02	23.0	17.0	-26.5	n/a	19.06	20.393	-8.962	right lateral orbitofrontal
+RJ02-RJ03	23.0	18.5	-21.0	n/a	20.064	20.596	-4.267	right lateral orbitofrontal
+RJ03-RJ04	24.0	19.5	-14.0	n/a	21.091	20.573	0.306	right lateral orbitofrontal
+RJ04-RJ05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ05-RJ06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ06-RJ07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ07-RJ08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RK01-RK02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RK02-RK03	39.5	-64.5	5.0	n/a	35.753	-57.392	8.69	right lateral occipital
+RK03-RK04	43.0	-64.0	7.5	n/a	40.294	-57.118	10.654	right lateral occipital
+RK04-RK05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RK05-RK06	53.5	-62.5	13.5	n/a	49.62	-56.088	14.282	right inferior parietal
+RK06-RK07	59.5	-61.5	16.0	n/a	54.149	-55.348	15.931	right inferior parietal
+RK07-RK08	64.5	-61.5	18.5	n/a	58.667	-54.848	18.018	right inferior parietal
+RL01-RL02	4.0	-42.0	28.0	n/a	5.763	-42.205	32.287	right isthmus cingulate
+RL10-RL11	55.0	-44.0	37.0	n/a	50.311	-41.701	34.15	right supramarginal
+RL11-RL12	61.5	-44.5	37.0	n/a	55.231	-41.595	34.321	right supramarginal
+RL02-RL03	10.0	-42.0	29.5	n/a	10.663	-42.58	33.335	right isthmus cingulate
+RL03-RL04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RL04-RL05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RL05-RL06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RL06-RL07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RL07-RL08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RL08-RL09	42.0	-41.5	36.5	n/a	40.439	-41.926	34.372	right supramarginal
+RL09-RL10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

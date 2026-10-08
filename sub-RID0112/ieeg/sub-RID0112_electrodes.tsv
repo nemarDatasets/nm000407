@@ -1,0 +1,101 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+RA01-RA02	28.5	-3.5	14.0	n/a	25.161	1.349	-1.604	right hippocampus
+RA10-RA11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA02-RA03	34.0	-5.0	16.0	n/a	29.962	0.183	-0.534	right hippocampus
+RA03-RA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA04-RA05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA05-RA06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA06-RA07	54.5	-11.5	22.0	n/a	48.667	-4.509	3.722	right middle temporal
+RA07-RA08	59.0	-14.5	22.0	n/a	53.49	-5.615	4.236	right middle temporal
+RA08-RA09	63.0	-17.0	22.5	n/a	58.041	-6.796	5.295	right middle temporal
+RA09-RA10	67.5	-19.0	23.0	n/a	62.842	-7.961	6.365	right middle temporal
+RB01-RB02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB10-RB11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB02-RB03	36.5	-15.5	27.0	n/a	31.978	-12.685	4.886	right parahippocampal
+RB03-RB04	41.0	-19.0	28.5	n/a	36.096	-15.277	6.223	right fusiform
+RB04-RB05	45.5	-22.5	29.5	n/a	40.195	-17.659	7.695	right fusiform
+RB05-RB06	50.5	-25.5	31.0	n/a	44.297	-19.771	8.746	right inferior temporal
+RB06-RB07	55.0	-29.0	32.5	n/a	48.418	-22.093	9.663	right inferior temporal
+RB07-RB08	59.0	-32.5	34.0	n/a	52.535	-24.685	11.0	right inferior temporal
+RB08-RB09	63.0	-35.5	36.0	n/a	56.634	-27.067	12.472	right inferior temporal
+RB09-RB10	67.0	-38.5	38.0	n/a	60.984	-29.434	13.956	right inferior temporal
+RC01-RC02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC10-RC11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC02-RC03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC03-RC04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC04-RC05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC05-RC06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC06-RC07	56.5	-34.0	41.0	n/a	51.63	-29.078	20.057	right middle temporal
+RC07-RC08	60.0	-36.0	43.5	n/a	55.207	-31.548	22.062	right middle temporal
+RC08-RC09	63.5	-38.5	46.0	n/a	59.053	-34.215	23.944	right middle temporal
+RC09-RC10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD01-RD02	57.5	-2.5	30.5	n/a	53.292	0.114	29.304	right superior temporal
+RD02-RD03	62.0	-3.0	29.5	n/a	58.018	1.352	28.946	right superior temporal
+RD03-RD04	66.0	-2.5	28.0	n/a	62.474	2.787	28.711	right superior temporal
+RD04-RD05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD05-RD06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD06-RD07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD07-RD08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE01-RE02	35.5	13.0	23.0	n/a	32.131	12.058	25.526	right insula
+RE02-RE03	35.5	14.5	25.5	n/a	32.405	12.244	30.401	right insula
+RE03-RE04	36.0	16.0	28.5	n/a	32.93	12.444	35.287	right precentral
+RE04-RE05	36.5	18.0	31.0	n/a	33.204	12.63	40.162	right precentral
+RE05-RE06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE06-RE07	38.0	22.0	35.5	n/a	33.734	13.212	50.046	right precentral
+RE07-RE08	39.0	24.0	38.5	n/a	34.008	13.398	54.921	right precentral
+RE08-RE09	40.5	25.5	41.5	n/a	34.282	13.584	59.796	right precentral
+RE09-RE10	41.5	27.0	44.0	n/a	34.556	13.769	64.671	right precentral
+RF01-RF02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF02-RF03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF03-RF04	19.5	29.0	9.5	n/a	14.911	27.72	18.816	right caudate
+RF04-RF05	20.5	31.0	12.0	n/a	15.671	28.416	23.428	right caudate
+RF05-RF06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF06-RF07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF07-RF08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG01-RG02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG02-RG03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG03-RG04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG04-RG05	23.0	54.0	2.0	n/a	14.485	53.053	29.135	right rostral middle frontal
+RG05-RG06	28.0	55.0	3.5	n/a	18.346	53.41	32.364	right rostral middle frontal
+RG06-RG07	33.5	56.0	5.0	n/a	22.207	53.768	35.593	right rostral middle frontal
+RH01-RH02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH02-RH03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH03-RH04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH04-RH05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH05-RH06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH06-RH07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI01-RI02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI02-RI03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI03-RI04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI04-RI05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI05-RI06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI06-RI07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI07-RI08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ01-RJ02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ02-RJ03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ03-RJ04	31.5	-23.0	67.5	n/a	31.235	-37.652	59.56	right inferior parietal
+RJ04-RJ05	31.0	-25.5	70.5	n/a	31.777	-41.167	63.249	right inferior parietal
+RJ05-RJ06	31.0	-27.5	74.5	n/a	32.07	-44.696	66.927	right inferior parietal
+RJ06-RJ07	31.0	-29.0	78.0	n/a	32.118	-47.7	69.752	right inferior parietal
+RJ07-RJ08	31.0	-31.0	81.0	n/a	32.416	-50.689	72.589	right inferior parietal
+RK01-RK02	39.0	-4.0	55.0	n/a	36.011	-16.242	54.327	right supramarginal
+RK02-RK03	43.5	-3.5	55.5	n/a	40.129	-15.33	56.725	right supramarginal
+RK03-RK04	47.5	-3.0	56.0	n/a	44.243	-14.688	59.545	right supramarginal
+RK04-RK05	51.0	-3.0	56.5	n/a	48.376	-14.256	62.229	right supramarginal
+RK05-RK06	55.5	-3.0	57.5	n/a	52.759	-13.81	64.925	right supramarginal
+RK06-RK07	60.0	-3.0	58.5	n/a	56.91	-13.59	67.474	right supramarginal
+RK07-RK08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RL01-RL02	36.0	3.0	59.0	n/a	32.491	-12.777	66.626	right postcentral
+RL02-RL03	36.5	5.0	61.0	n/a	32.481	-11.914	71.339	right postcentral
+RL03-RL04	37.0	7.0	63.0	n/a	32.471	-11.051	76.053	right precentral
+RL04-RL05	37.5	9.0	64.5	n/a	32.752	-10.325	80.086	right precentral
+RL05-RL06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RL06-RL07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RL07-RL08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RM01-RM02	22.0	-12.0	63.5	n/a	20.882	-28.355	59.51	right superior parietal
+RM02-RM03	22.0	-12.5	66.5	n/a	21.027	-30.199	64.269	right superior parietal
+RM03-RM04	22.0	-13.0	69.5	n/a	21.424	-32.028	69.039	right superior parietal
+RM04-RM05	22.5	-13.5	72.0	n/a	21.82	-33.857	73.81	right superior parietal
+RM05-RM06	23.0	-14.0	75.0	n/a	22.234	-35.897	78.445	right superior parietal
+RM06-RM07	23.5	-14.0	78.5	n/a	22.673	-37.608	82.103	right superior parietal
+RM07-RM08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

@@ -1,0 +1,17 @@
+{
+  "site": {
+    "Description": "Recording centre",
+    "Levels": {
+      "HUP": "Hospital of the University of Pennsylvania"
+    }
+  },
+  "engel_12mo": {
+    "Description": "Engel outcome class at 12 months as given in the release metadata (engel_12); decimal subclasses (e.g. 1.1 = IA)"
+  },
+  "engel_24mo": {
+    "Description": "Engel outcome class at 24 months as given in the release metadata (engel_24)"
+  },
+  "flagged_bad_sleep_staging": {
+    "Description": "Listed in files/metadata/bad_sleep_stage_patients.npy of the release"
+  }
+}

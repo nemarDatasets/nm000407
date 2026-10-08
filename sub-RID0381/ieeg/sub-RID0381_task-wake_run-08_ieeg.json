@@ -1,0 +1,32 @@
+{
+  "TaskName": "wake",
+  "TaskDescription": "Wakefulness (awake, eyes state not specified); interictal clip selected by the authors (SleepSEEG staging for sleep; artifact-free awake segment for wake); duration as in RecordingDuration.",
+  "SamplingFrequency": 204.0,
+  "PowerLineFrequency": 60,
+  "RecordingDuration": 30.0,
+  "RecordingType": "continuous",
+  "iEEGReference": "bipolar (adjacent contacts on the same electrode)",
+  "SoftwareFilters": {
+    "powerline_notch": {
+      "type": "second-order IIR notch, quality factor 100, zero-phase",
+      "frequencies_Hz": [
+        60,
+        120,
+        180
+      ]
+    },
+    "downsampling": {
+      "description": "from the original rate to the lowest integer factor above 200 Hz (e.g. 1024 -> 256 Hz, 500 -> 250 Hz)"
+    },
+    "demeaning": {
+      "description": "channel mean removed"
+    }
+  },
+  "MiscChannelCount": 93,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "Manufacturer": "n/a",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "clinically determined",
+  "ElectrodeManufacturer": "Ad-Tech Medical Instruments"
+}

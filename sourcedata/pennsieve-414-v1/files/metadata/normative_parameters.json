@@ -1,0 +1,44 @@
+{
+    "1": {
+        "spike_threshold": 1,
+        "min_normative_bandpower": 10,
+        "min_normative_coherence": 4,
+        "engel_time": 12,
+        "engel_threshold": 1.1
+    },
+    "2": {
+        "spike_threshold": 1,
+        "min_normative_bandpower": 10,
+        "min_normative_coherence": 4,
+        "engel_time": 12,
+        "engel_threshold": 1.2
+    },
+    "3": {
+        "spike_threshold": 1,
+        "min_normative_bandpower": 10,
+        "min_normative_coherence": 4,
+        "engel_time": 12,
+        "engel_threshold": 1.9
+    },
+    "4": {
+        "spike_threshold": 1,
+        "min_normative_bandpower": 10,
+        "min_normative_coherence": 4,
+        "engel_time": 24,
+        "engel_threshold": 1.1
+    },
+    "5": {
+        "spike_threshold": 1,
+        "min_normative_bandpower": 10,
+        "min_normative_coherence": 4,
+        "engel_time": 24,
+        "engel_threshold": 1.2
+    },
+    "6": {
+        "spike_threshold": 1,
+        "min_normative_bandpower": 10,
+        "min_normative_coherence": 4,
+        "engel_time": 24,
+        "engel_threshold": 1.9
+    }
+}

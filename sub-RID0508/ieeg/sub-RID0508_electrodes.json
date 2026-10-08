@@ -1,0 +1,17 @@
+{
+  "mm_x": {
+    "Description": "Coordinate in the subject's native space as given in the release metadata (mm_x/mm_y/mm_z)",
+    "Units": "mm"
+  },
+  "mm_y": {
+    "Description": "see mm_x",
+    "Units": "mm"
+  },
+  "mm_z": {
+    "Description": "see mm_x",
+    "Units": "mm"
+  },
+  "region": {
+    "Description": "final_label of the bipolar channel in the release metadata"
+  }
+}

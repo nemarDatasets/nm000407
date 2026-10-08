@@ -1,0 +1,105 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LA01-LA02	-25.0	-6.0	-22.0	n/a	-28.181	20.122	-0.517	left amygdala
+LA02-LA03	-30.0	-6.0	-21.5	n/a	-32.816	19.963	-0.012	left amygdala
+LA03-LA04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LAST01-LAST02	-29.5	-1.5	-46.0	n/a	-31.274	24.545	-22.396	left inferior temporal
+LAST02-LAST03	-38.0	0.5	-50.0	n/a	-38.197	27.112	-25.813	left inferior temporal
+LAST03-LAST04	-47.0	1.5	-47.0	n/a	-45.555	28.236	-21.766	left inferior temporal
+LG01-LG02	-37.0	-48.5	66.5	n/a	-39.431	-23.669	76.316	left superior parietal
+LG02-LG03	-38.0	-37.0	66.5	n/a	-40.711	-13.956	77.089	left postcentral
+LG03-LG04	-39.5	-25.5	66.5	n/a	-41.755	-3.992	77.869	left postcentral
+LG04-LG05	-41.0	-16.0	65.5	n/a	-42.549	5.778	77.142	left precentral
+LG05-LG06	-37.5	-6.5	63.5	n/a	-41.137	15.184	74.4	left precentral
+LG06-LG07	-32.0	3.0	60.5	n/a	-38.719	23.672	70.63	left caudal middle frontal
+LG07-LG08	-31.5	13.5	55.5	n/a	-36.569	32.885	66.881	left caudal middle frontal
+LG08-LG09	-38.5	-17.5	55.0	n/a	-40.318	4.403	67.596	left precentral
+LG09-LG10	-45.5	-48.5	58.0	n/a	-46.252	-24.461	70.805	left supramarginal
+LG10-LG11	-48.0	-38.5	58.5	n/a	-48.256	-15.015	71.572	left postcentral
+LG11-LG12	-49.5	-29.0	58.5	n/a	-49.538	-5.275	71.346	left postcentral
+LG12-LG13	-49.5	-18.5	56.5	n/a	-49.846	4.524	70.118	left postcentral
+LG13-LG14	-46.5	-6.5	53.5	n/a	-48.44	14.174	67.383	left precentral
+LG14-LG15	-41.5	4.5	51.5	n/a	-45.801	23.388	64.133	left caudal middle frontal
+LG15-LG16	-40.0	12.5	48.0	n/a	-43.887	32.35	60.377	left caudal middle frontal
+LG16-LG17	-42.0	-27.0	45.5	n/a	-45.2	-3.814	58.873	left postcentral
+LG17-LG18	-45.0	-65.0	46.5	n/a	-48.467	-39.878	60.376	left inferior parietal
+LG18-LG19	-49.5	-56.5	48.0	n/a	-51.682	-30.742	62.138	left inferior parietal
+LG19-LG20	-53.0	-47.0	49.5	n/a	-53.93	-21.318	63.405	left supramarginal
+LG20-LG21	-54.5	-36.5	50.0	n/a	-54.966	-11.598	64.177	left supramarginal
+LG21-LG22	-54.5	-26.0	50.5	n/a	-55.041	-1.359	64.963	left postcentral
+LG22-LG23	-53.0	-14.5	50.0	n/a	-53.395	8.487	64.233	left postcentral
+LG23-LG24	-48.5	-2.0	48.5	n/a	-50.257	17.431	62.475	left precentral
+LG24-LG25	-47.0	-33.5	43.5	n/a	-51.061	-11.755	56.663	left precentral
+LG25-LG26	-51.0	-67.0	39.5	n/a	-55.056	-40.349	52.373	left inferior parietal
+LG26-LG27	-54.0	-58.0	40.0	n/a	-57.075	-30.43	53.653	left supramarginal
+LG27-LG28	-56.5	-47.0	40.5	n/a	-58.354	-20.731	54.926	left supramarginal
+LG28-LG29	-58.0	-34.5	42.5	n/a	-59.395	-10.795	56.705	left supramarginal
+LG29-LG30	-58.5	-26.0	42.5	n/a	-60.174	-1.527	56.465	left postcentral
+LG30-LG31	-58.5	-17.5	40.5	n/a	-59.011	8.088	54.729	left postcentral
+LG31-LG32	-57.0	-6.5	39.0	n/a	-56.398	18.222	53.506	left precentral
+LG32-LG33	-56.5	-32.0	33.0	n/a	-57.112	-6.049	46.829	left inferior parietal
+LG33-LG34	-58.5	-58.5	30.0	n/a	-60.26	-30.481	43.154	left inferior parietal
+LG34-LG35	-62.0	-48.5	30.5	n/a	-63.003	-20.828	44.428	left supramarginal
+LG35-LG36	-64.0	-37.5	29.5	n/a	-64.278	-11.317	43.695	left supramarginal
+LG36-LG37	-63.0	-27.0	30.0	n/a	-63.119	-1.514	43.966	left supramarginal
+LG37-LG38	-62.0	-17.5	29.0	n/a	-61.96	8.288	44.237	left postcentral
+LG38-LG39	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG39-LG40	-54.5	6.5	27.5	n/a	-54.997	27.795	44.766	left precentral
+LG40-LG41	-55.0	-25.5	24.0	n/a	-57.256	-1.694	39.448	left pars opercularis
+LG41-LG42	-59.5	-59.0	21.0	n/a	-62.94	-31.032	33.64	left superior temporal
+LG42-LG43	-62.5	-48.5	20.0	n/a	-64.992	-20.095	33.448	left superior temporal
+LG43-LG44	-65.0	-37.0	20.5	n/a	-65.553	-9.899	35.234	left superior temporal
+LG44-LG45	-64.0	-25.5	20.0	n/a	-64.148	-0.103	36.004	left supramarginal
+LG45-LG46	-61.5	-15.0	16.5	n/a	-62.268	10.009	34.781	left postcentral
+LG46-LG47	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG47-LG48	-58.0	7.0	18.5	n/a	-57.698	27.948	36.272	left pars opercularis
+LG48-LG49	-59.5	-21.0	14.5	n/a	-60.82	2.61	30.071	left superior temporal
+LG49-LG50	-63.5	-50.5	9.0	n/a	-65.917	-22.07	24.392	left middle temporal
+LG50-LG51	-65.0	-39.5	8.5	n/a	-66.724	-11.854	25.178	left superior temporal
+LG51-LG52	-65.5	-28.0	9.5	n/a	-66.287	-2.346	26.442	left superior temporal
+LG52-LG53	-64.0	-17.5	8.0	n/a	-64.389	7.249	26.205	left superior temporal
+LG53-LG54	-61.5	-6.0	7.0	n/a	-62.012	17.132	24.975	left superior temporal
+LG54-LG55	-59.5	5.0	6.5	n/a	-59.658	27.733	24.265	left precentral
+LG55-LG56	-55.5	13.5	8.5	n/a	-55.764	36.1	26.492	left pars opercularis
+LG56-LG57	-58.5	-19.0	4.5	n/a	-59.966	6.278	22.168	left superior temporal
+LG57-LG58	-65.0	-50.5	-1.5	n/a	-66.42	-21.863	16.395	left middle temporal
+LG58-LG59	-66.0	-40.0	-2.0	n/a	-66.955	-12.587	16.154	left middle temporal
+LG59-LG60	-66.5	-29.5	-4.0	n/a	-67.011	-3.025	14.92	left middle temporal
+LG60-LG61	-65.0	-18.0	-5.0	n/a	-64.664	7.82	14.217	left middle temporal
+LG61-LG62	-61.5	-5.5	-3.0	n/a	-61.345	18.897	15.019	left superior temporal
+LG62-LG63	-58.0	3.0	-1.5	n/a	-58.437	27.492	16.753	left superior temporal
+LG63-LG64	-55.5	10.5	-3.0	n/a	-55.517	35.654	16.475	left precentral
+LH01-LH02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LH02-LH03	-44.5	-8.0	-20.5	n/a	-43.955	16.901	0.925	left superior temporal
+LH03-LH04	-50.5	-6.0	-21.5	n/a	-48.411	18.743	-0.016	left middle temporal
+LIPI01-LIPI02	0.5	-64.0	24.5	n/a	-9.676	-39.084	40.316	left precuneus
+LIPI02-LIPI03	1.5	-66.5	34.0	n/a	-9.285	-43.474	49.196	right precuneus
+LIPI03-LIPI04	0.0	-69.0	44.0	n/a	-10.136	-47.184	58.598	left precuneus
+LIPI04-LIPI05	-5.5	-70.0	53.0	n/a	-14.475	-48.763	66.566	left precuneus
+LIPI05-LIPI06	-14.0	-69.0	60.0	n/a	-22.101	-46.916	70.634	left superior parietal
+LMPI01-LMPI02	4.0	-63.5	39.0	n/a	-7.654	-40.835	52.768	right precuneus
+LMPI02-LMPI03	2.0	-69.0	45.0	n/a	-8.656	-47.64	59.083	left precuneus
+LMPI03-LMPI04	-4.5	-73.0	51.0	n/a	-13.632	-52.357	64.964	left precuneus
+LMPI04-LMPI05	-14.0	-75.5	55.0	n/a	-22.39	-53.42	66.952	left superior parietal
+LMPI05-LMPI06	-25.5	-75.0	54.0	n/a	-32.222	-51.488	65.524	left superior parietal
+LMST01-LMST02	-34.5	-19.0	-36.5	n/a	-37.075	7.266	-13.863	left fusiform
+LMST02-LMST03	-45.5	-20.0	-37.0	n/a	-46.821	6.487	-14.366	left inferior temporal
+LMST03-LMST04	-56.0	-19.5	-33.5	n/a	-55.89	7.584	-11.316	left inferior temporal
+LOI01-LOI02	-18.0	-104.0	0.0	n/a	-27.813	-76.925	18.789	left lateral occipital
+LOI02-LOI03	-27.5	-99.5	3.5	n/a	-35.981	-73.358	21.906	left lateral occipital
+LOI03-LOI04	-36.0	-93.5	8.5	n/a	-43.486	-67.586	25.582	left lateral occipital
+LOI04-LOI05	-43.5	-87.5	13.0	n/a	-50.038	-61.038	28.778	left lateral occipital
+LOI05-LOI06	-50.0	-80.0	17.5	n/a	-55.644	-53.483	32.001	left inferior parietal
+LPF01-LPF02	-50.5	34.0	-4.5	n/a	-50.096	57.569	16.574	left pars triangularis
+LPF02-LPF03	-50.5	27.0	0.5	n/a	-50.567	49.371	20.849	left pars opercularis
+LPF03-LPF04	-52.5	19.0	6.0	n/a	-52.984	40.868	25.118	left pars opercularis
+LPST01-LPST02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LPST02-LPST03	-54.5	-48.5	-26.5	n/a	-56.225	-20.631	-7.599	left inferior temporal
+LPST03-LPST04	-62.5	-48.0	-20.0	n/a	-63.107	-19.06	-1.54	left inferior temporal
+RRPT01-RRPT02	45.0	-84.0	5.0	n/a	29.872	-62.348	25.086	right lateral occipital
+RRPT02-RRPT03	52.0	-75.5	1.5	n/a	35.982	-54.748	22.284	right lateral occipital
+RRPT03-RRPT04	57.5	-67.0	-3.0	n/a	40.597	-46.205	19.012	right lateral occipital
+RRPT04-RRPT05	62.0	-58.0	-5.5	n/a	44.969	-37.697	16.739	right middle temporal
+RRPT05-RRPT06	65.0	-48.5	-7.0	n/a	48.847	-28.974	14.974	right middle temporal
+RSPI03-RSPI04	-2.5	26.5	60.0	n/a	-8.883	46.036	73.195	left superior frontal
+RSPI04-RSPI05	-10.5	24.5	64.5	n/a	-16.121	43.271	76.634	left superior frontal
+RSPI05-RSPI06	-19.0	20.0	64.0	n/a	-24.298	39.136	75.534	left superior frontal

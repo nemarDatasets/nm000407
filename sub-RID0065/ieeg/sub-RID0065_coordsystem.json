@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "x/y/z are the MNI coordinates the release gives for each bipolar channel (columns mni_x/mni_y/mni_z of files/metadata/combined_atlas_metadata.csv); the template variant is not stated in the release. Each row is a bipolar channel (virtual electrode), not a physical contact. n/a where the release gives no coordinates."
+}

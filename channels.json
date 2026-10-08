@@ -1,0 +1,17 @@
+{
+  "type": {
+    "Description": "MISC: bipolar derivation of two intracranial contacts; the release does not state per channel whether the electrode is a subdural (ECoG) or depth (SEEG) electrode (cohort: 29 primarily ECoG, 76 primarily SEEG subjects; paper)."
+  },
+  "region": {
+    "Description": "Anatomical label of the bipolar channel ('final_label' in files/metadata/combined_atlas_metadata.csv of the release)"
+  },
+  "soz": {
+    "Description": "True if either contact of the pair was marked seizure-onset zone in the release metadata (ch1_soz/ch2_soz)"
+  },
+  "spike_rate": {
+    "Description": "Mean of the two contacts' interictal spike rates given in the release metadata (ch1_spike_rate/ch2_spike_rate); units as in the release (not stated)"
+  },
+  "resected": {
+    "Description": "True if either contact was in the resection zone per the release metadata (ch1_resected/ch2_resected); n/a when not given"
+  }
+}

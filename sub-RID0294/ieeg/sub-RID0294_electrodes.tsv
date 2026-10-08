@@ -1,0 +1,79 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+RA01-RA02	24.5	-10.5	-25.5	n/a	17.847	17.445	-13.665	right hippocampus
+RA02-RA03	30.0	-9.5	-25.0	n/a	22.946	17.74	-13.576	right hippocampus
+RA03-RA04	36.0	-9.0	-25.0	n/a	27.803	17.754	-13.521	right hippocampus
+RA04-RA05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA05-RA06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA06-RA07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RA07-RA08	58.5	-8.0	-23.5	n/a	47.364	18.535	-12.045	right middle temporal
+RB01-RB02	26.5	-27.0	-19.0	n/a	19.852	0.069	-10.732	right parahippocampal
+RB02-RB03	31.0	-29.0	-19.0	n/a	24.094	-2.522	-11.321	right parahippocampal
+RB03-RB04	35.0	-32.0	-19.0	n/a	28.078	-5.143	-11.866	right fusiform
+RB04-RB05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RB05-RB06	43.5	-38.5	-18.5	n/a	36.532	-11.137	-12.215	right fusiform
+RB06-RB07	46.5	-41.5	-19.0	n/a	40.274	-14.04	-12.793	right fusiform
+RB07-RB08	50.5	-45.0	-19.0	n/a	44.274	-16.913	-13.415	right inferior temporal
+RB08-RB09	55.5	-48.5	-19.0	n/a	48.274	-19.785	-14.038	right inferior temporal
+RB09-RB10	60.5	-51.5	-18.5	n/a	52.532	-22.627	-14.705	right inferior temporal
+RB10-RB11	65.0	-54.5	-18.0	n/a	56.516	-25.248	-15.249	right inferior temporal
+RB11-RB12	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC01-RC02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC02-RC03	24.0	-29.0	-17.5	n/a	17.951	-2.633	-9.542	right parahippocampal
+RC03-RC04	26.0	-33.0	-16.0	n/a	20.244	-7.171	-8.708	right parahippocampal
+RC04-RC05	28.0	-37.0	-15.0	n/a	22.438	-11.57	-8.344	right parahippocampal
+RC05-RC06	30.0	-40.5	-13.5	n/a	24.535	-15.83	-8.45	right fusiform
+RC06-RC07	32.0	-44.5	-11.5	n/a	27.004	-20.45	-8.208	right fusiform
+RC07-RC08	34.5	-49.5	-11.5	n/a	29.473	-25.07	-7.967	right fusiform
+RC08-RC09	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC09-RC10	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC10-RC11	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RC11-RC12	46.5	-67.5	-8.5	n/a	39.088	-42.266	-7.629	right lateral occipital
+RD01-RD02	12.0	-62.0	-9.5	n/a	8.367	-36.659	-7.01	right lingual
+RD02-RD03	16.5	-65.0	-9.5	n/a	12.125	-39.813	-7.666	right lingual
+RD03-RD04	20.5	-67.0	-8.0	n/a	16.273	-42.211	-7.114	right lingual
+RD04-RD05	24.5	-69.0	-5.5	n/a	20.229	-44.275	-5.892	right lingual
+RD05-RD06	30.5	-71.5	-2.5	n/a	24.639	-46.588	-3.775	right fusiform
+RD06-RD07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RD07-RD08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE01-RE02	8.0	-49.0	29.0	n/a	6.8	-25.79	31.646	right isthmus cingulate
+RE02-RE03	13.0	-48.5	30.5	n/a	11.771	-26.168	32.094	right isthmus cingulate
+RE03-RE04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE04-RE05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE05-RE06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE06-RE07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RE07-RE08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RF01-RF02	44.5	5.5	1.5	n/a	36.929	27.168	9.712	right insula
+RF02-RF03	45.0	6.5	6.5	n/a	37.813	27.281	14.88	right precentral
+RF03-RF04	46.0	8.5	11.0	n/a	38.857	27.564	19.533	right precentral
+RF04-RF05	48.0	10.0	16.0	n/a	39.917	27.595	24.108	right pars opercularis
+RF05-RF06	49.0	11.5	21.5	n/a	40.977	27.626	28.684	right pars opercularis
+RF06-RF07	49.5	14.5	27.5	n/a	42.263	28.19	33.37	right pars opercularis
+RF07-RF08	51.0	14.5	34.0	n/a	43.663	28.363	38.449	right pars opercularis
+RG01-RG02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG02-RG03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG03-RG04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG04-RG05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RG05-RG06	38.0	46.0	15.0	n/a	29.847	60.186	28.436	right rostral middle frontal
+RG06-RG07	43.0	46.5	17.0	n/a	34.176	60.444	30.27	right rostral middle frontal
+RG07-RG08	47.5	46.5	19.5	n/a	38.505	60.702	32.104	right rostral middle frontal
+RH01-RH02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH02-RH03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH03-RH04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH04-RH05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH05-RH06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH06-RH07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RH07-RH08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI01-RI02	31.5	-3.0	1.0	n/a	25.535	18.236	9.434	right putamen
+RI02-RI03	31.0	-1.5	6.5	n/a	25.289	18.368	14.311	right putamen
+RI03-RI04	30.5	-0.5	12.0	n/a	25.042	18.499	19.188	right putamen
+RI04-RI05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI05-RI06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI06-RI07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RI07-RI08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ01-RJ02	13.5	13.5	-12.0	n/a	7.937	36.46	4.15	right putamen
+RJ02-RJ03	15.0	16.0	-7.0	n/a	9.609	37.727	8.433	right putamen
+RJ03-RJ04	17.0	18.5	-0.5	n/a	11.638	38.885	13.141	right caudate
+RJ04-RJ05	19.0	22.0	6.0	n/a	13.634	40.545	18.005	right caudate
+RJ05-RJ06	21.0	25.5	11.5	n/a	15.291	42.064	22.365	right caudate
+RJ06-RJ07	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RJ07-RJ08	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

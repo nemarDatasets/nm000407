@@ -1,0 +1,75 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LCZ01-LCZ02	-19.5	-40.0	77.5	n/a	-16.212	-31.987	55.015	left postcentral
+LCZ02-LCZ03	-25.5	-33.0	76.0	n/a	-22.951	-24.683	55.063	left postcentral
+LCZ03-LCZ04	-32.0	-26.0	73.5	n/a	-29.434	-17.177	54.104	left postcentral
+LFP02-LFP03	-31.0	69.5	-9.0	n/a	-31.258	84.15	0.265	left rostral middle frontal
+LFP03-LFP04	-40.0	65.5	-6.5	n/a	-39.444	79.437	2.188	left rostral middle frontal
+LFP04-LFP05	-45.5	57.5	-3.0	n/a	-44.694	72.028	4.489	left rostral middle frontal
+LG01-LG02	-45.0	-24.5	61.0	n/a	-41.292	-13.632	44.114	left postcentral
+LG02-LG03	-45.5	-14.0	57.0	n/a	-43.147	-4.124	42.755	left postcentral
+LG03-LG04	-46.5	-4.5	53.5	n/a	-43.986	5.472	40.441	left precentral
+LG04-LG05	-46.5	4.5	50.5	n/a	-43.171	15.403	38.696	left caudal middle frontal
+LG05-LG06	-45.5	13.5	45.5	n/a	-41.696	24.62	36.04	left caudal middle frontal
+LG06-LG07	-44.5	23.0	39.5	n/a	-40.632	33.473	32.887	left caudal middle frontal
+LG07-LG08	-43.0	32.5	34.0	n/a	-39.48	43.128	30.178	left rostral middle frontal
+LG08-LG09	-47.0	2.0	42.5	n/a	-42.671	13.971	32.809	left precentral
+LG09-LG10	-51.5	-27.0	52.0	n/a	-46.879	-15.275	36.395	left postcentral
+LG10-LG11	-52.0	-16.0	48.0	n/a	-48.254	-5.683	35.056	left precentral
+LG11-LG12	-53.0	-6.5	43.5	n/a	-49.333	3.871	32.732	left precentral
+LG12-LG13	-52.0	2.0	39.0	n/a	-49.1	13.117	30.004	left precentral
+LG13-LG14	-50.0	10.5	35.0	n/a	-47.186	22.658	27.346	left precentral
+LG14-LG15	-49.0	20.5	31.0	n/a	-45.354	32.678	24.647	left rostral middle frontal
+LG15-LG16	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG16-LG17	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG17-LG18	-54.5	-33.0	43.5	n/a	-51.257	-17.826	27.309	left supramarginal
+LG18-LG19	-56.0	-21.0	39.5	n/a	-52.913	-8.038	25.938	left postcentral
+LG19-LG20	-56.0	-11.0	34.5	n/a	-53.059	1.725	24.152	left postcentral
+LG20-LG21	-56.5	-4.0	29.0	n/a	-53.067	10.929	21.414	left precentral
+LG21-LG22	-54.0	5.5	24.0	n/a	-51.083	20.19	18.28	left precentral
+LG22-LG23	-51.5	16.5	20.5	n/a	-48.969	30.013	15.612	left pars opercularis
+LG23-LG24	-50.0	25.5	15.0	n/a	-47.508	39.43	12.437	left pars opercularis
+LG24-LG25	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG25-LG26	-60.5	-35.0	34.5	n/a	-56.307	-19.464	18.614	left supramarginal
+LG26-LG27	-61.0	-25.5	30.0	n/a	-56.934	-9.786	16.808	left supramarginal
+LG27-LG28	-60.5	-16.5	24.0	n/a	-56.811	-0.021	14.535	left postcentral
+LG28-LG29	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LG29-LG30	-57.0	2.5	12.0	n/a	-53.943	18.892	9.18	left precentral
+LG30-LG31	-55.0	11.5	8.5	n/a	-51.988	28.193	6.544	left pars opercularis
+LG31-LG32	-52.0	21.0	3.5	n/a	-50.513	37.41	3.888	left pars triangularis
+LG32-LG33	-57.5	-9.5	11.5	n/a	-55.585	7.677	6.459	left postcentral
+LG33-LG34	-65.0	-39.5	22.0	n/a	-61.756	-21.666	9.942	left supramarginal
+LG34-LG35	-65.5	-29.0	19.0	n/a	-61.984	-11.424	8.114	left supramarginal
+LG35-LG36	-63.5	-19.5	13.5	n/a	-60.763	-2.049	4.929	left supramarginal
+LG36-LG37	-61.0	-10.5	7.0	n/a	-59.26	7.129	1.775	left superior temporal
+LG37-LG38	-59.5	-1.5	1.5	n/a	-57.023	16.232	-0.83	left superior temporal
+LG38-LG39	-56.5	7.0	-4.0	n/a	-53.996	25.183	-3.88	left superior temporal
+LG39-LG40	-52.0	15.0	-8.5	n/a	-51.45	34.049	-6.95	left superior temporal
+LG40-LG41	-59.0	-13.0	2.0	n/a	-57.532	5.507	-3.023	left superior temporal
+LG41-LG42	-68.5	-40.5	12.5	n/a	-65.447	-22.571	1.267	left superior temporal
+LG42-LG43	-69.0	-31.5	8.5	n/a	-66.444	-13.496	-1.015	left superior temporal
+LG43-LG44	-67.0	-22.5	2.0	n/a	-64.9	-4.558	-4.148	left superior temporal
+LG44-LG45	-63.5	-13.5	-4.0	n/a	-62.155	4.59	-7.229	left superior temporal
+LG45-LG46	-61.0	-5.0	-8.0	n/a	-59.918	13.693	-9.834	left superior temporal
+LG46-LG47	-58.0	3.0	-13.0	n/a	-56.932	22.883	-12.905	left superior temporal
+LG47-LG48	-54.0	11.5	-18.5	n/a	-53.706	32.116	-15.966	left superior temporal
+LG48-LG49	-60.5	-16.0	-8.5	n/a	-59.466	3.136	-11.986	left middle temporal
+LG49-LG50	-69.0	-44.0	1.5	n/a	-66.88	-26.177	-8.575	left middle temporal
+LG50-LG51	-69.0	-35.5	-3.5	n/a	-67.169	-16.776	-11.345	left middle temporal
+LG51-LG52	-68.5	-26.5	-8.5	n/a	-66.525	-7.166	-13.577	left middle temporal
+LG52-LG53	-65.5	-17.0	-13.5	n/a	-63.82	2.222	-16.68	left middle temporal
+LG53-LG54	-62.0	-7.5	-18.0	n/a	-60.636	11.694	-19.763	left middle temporal
+LG54-LG55	-58.5	0.0	-23.5	n/a	-57.849	20.602	-22.823	left middle temporal
+LG55-LG56	-55.0	7.0	-29.5	n/a	-55.502	29.187	-25.883	left middle temporal
+LG56-LG57	-58.5	-20.5	-18.5	n/a	-58.537	0.191	-21.748	left middle temporal
+LG57-LG58	-64.0	-47.5	-7.0	n/a	-63.576	-28.662	-17.738	left middle temporal
+LG58-LG59	-65.0	-39.0	-13.0	n/a	-64.586	-19.387	-20.538	left middle temporal
+LG59-LG60	-64.5	-30.5	-19.5	n/a	-63.604	-10.054	-23.734	left inferior temporal
+LG60-LG61	-62.5	-21.5	-23.5	n/a	-61.339	-0.99	-26.836	left middle temporal
+LG61-LG62	-60.5	-12.5	-27.5	n/a	-59.864	8.227	-29.492	left middle temporal
+LG62-LG63	-59.0	-4.0	-33.5	n/a	-58.911	17.599	-32.19	left middle temporal
+LG63-LG64	-55.5	4.5	-40.0	n/a	-55.966	27.029	-35.282	left middle temporal
+LST03-LST04	-52.0	0.5	-46.5	n/a	-53.666	24.254	-42.971	left inferior temporal
+LFP05-LFP06	-48.5	46.5	0.5	n/a	-47.102	62.603	6.606	left pars triangularis
+LFP01-LFP02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LST01-LST02	-38.0	13.5	-46.5	n/a	-39.351	36.859	-40.653	left superior temporal
+LST02-LST03	-45.5	8.0	-48.0	n/a	-46.951	31.154	-42.638	left middle temporal

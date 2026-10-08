@@ -1,0 +1,49 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LFP01-LFP02	-25.5	67.0	4.5	n/a	-21.121	90.3	15.245	left superior frontal
+LFP02-LFP03	-27.5	64.5	15.5	n/a	-22.336	86.218	23.928	left superior frontal
+LFP03-LFP04	-29.5	60.0	25.5	n/a	-23.15	80.907	32.253	left superior frontal
+LFP04-LFP05	-29.0	52.5	35.0	n/a	-23.3	74.603	40.226	left superior frontal
+LFP05-LFP06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LIH01-LIH02	-6.0	68.5	7.5	n/a	-4.708	91.771	17.178	left superior frontal
+LIH02-LIH03	-5.0	65.0	17.5	n/a	-2.936	87.007	25.662	left superior frontal
+LIH03-LIH04	-5.0	59.5	27.0	n/a	-1.931	81.779	34.184	left superior frontal
+LIH04-LIH05	-5.0	53.0	37.0	n/a	-1.433	76.322	42.75	left superior frontal
+LIH05-LIH06	-5.5	47.5	47.5	n/a	-1.793	70.511	50.876	left superior frontal
+LIH06-LIH07	-8.0	41.5	56.5	n/a	-3.977	63.859	57.588	left superior frontal
+LIH07-LIH08	-12.0	33.5	60.5	n/a	-8.365	56.561	60.917	left superior frontal
+LLT01-LLT02	-67.0	-9.5	0.5	n/a	-61.99	17.421	6.792	left superior temporal
+LLT02-LLT03	-66.5	-8.0	11.5	n/a	-60.83	17.785	16.566	left postcentral
+LLT03-LLT04	-66.5	-6.5	22.5	n/a	-58.937	18.128	26.196	left postcentral
+LLT04-LLT05	-63.5	-6.0	33.5	n/a	-55.976	18.332	36.115	left postcentral
+LLT05-LLT06	-57.5	-6.0	44.0	n/a	-50.787	18.198	44.493	left precentral
+LOF01-LOF02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LOF02-LOF03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LOF03-LOF04	-58.5	22.0	1.5	n/a	-50.802	47.831	10.079	left pars triangularis
+LOF04-LOF05	-60.5	20.5	12.0	n/a	-52.123	45.699	19.228	left pars triangularis
+LOF05-LOF06	-60.0	18.0	22.0	n/a	-51.677	42.921	28.417	left pars opercularis
+LOF06-LOF07	-58.5	15.5	33.0	n/a	-49.71	39.504	37.695	left pars opercularis
+LOF07-LOF08	-55.0	11.0	43.5	n/a	-46.21	34.932	45.897	left caudal middle frontal
+RFP01-RFP02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RFP02-RFP03	35.5	55.0	20.5	n/a	33.467	76.274	27.806	right rostral middle frontal
+RFP03-RFP04	38.5	47.5	27.0	n/a	35.593	68.277	33.397	right rostral middle frontal
+RFP04-RFP05	40.5	38.0	32.5	n/a	37.314	59.426	38.347	right rostral middle frontal
+RFP05-RFP06	41.5	29.5	37.0	n/a	38.258	50.676	41.901	right rostral middle frontal
+RIH01-RIH02	0.0	60.5	-19.5	n/a	1.212	85.095	-4.766	right medial orbitofrontal
+RIH02-RIH03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RIH03-RIH04	-0.5	62.0	3.5	n/a	1.505	86.234	14.737	right superior frontal
+RIH04-RIH05	1.5	63.0	15.0	n/a	3.591	85.84	24.163	right superior frontal
+RIH05-RIH06	6.5	62.5	25.0	n/a	8.186	84.263	32.322	right superior frontal
+RIH06-RIH07	14.0	60.5	33.0	n/a	14.694	81.384	38.779	right superior frontal
+RIH07-RIH08	21.5	54.5	36.5	n/a	21.483	75.625	41.915	right superior frontal
+RLT01-RLT02	59.0	3.0	-24.0	n/a	53.468	27.792	-15.759	right middle temporal
+RLT02-RLT03	60.0	4.5	-13.0	n/a	54.192	28.899	-5.732	right superior temporal
+RLT03-RLT04	61.0	6.0	-2.0	n/a	55.161	29.999	4.246	right superior temporal
+RLT04-RLT05	61.0	8.5	9.5	n/a	56.129	31.099	14.225	right precentral
+RLT05-RLT06	60.0	10.0	20.5	n/a	56.051	31.257	24.186	right precentral
+ROF01-ROF02	40.0	36.0	-22.5	n/a	35.853	61.477	-10.977	right lateral orbitofrontal
+ROF02-ROF03	47.5	40.5	-16.5	n/a	42.682	63.777	-4.96	right pars orbitalis
+ROF03-ROF04	52.5	41.5	-6.5	n/a	46.666	63.921	3.709	right pars triangularis
+ROF07-ROF08	45.0	29.5	35.5	n/a	41.48	50.552	40.222	right rostral middle frontal
+ROF04-ROF05	53.0	40.0	4.5	n/a	47.687	62.343	13.065	right pars triangularis
+ROF05-ROF06	51.5	37.5	16.0	n/a	46.985	59.248	22.92	right pars triangularis
+ROF06-ROF07	49.5	34.0	27.0	n/a	45.144	55.321	32.277	right rostral middle frontal

@@ -1,0 +1,71 @@
+name	x	y	z	size	mm_x	mm_y	mm_z	region
+LAF01-LAF02	-44.0	59.5	4.0	n/a	-28.982	69.634	27.764	left rostral middle frontal
+LAF02-LAF03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LAF03-LAF04	-54.0	40.0	1.5	n/a	-39.81	53.55	23.943	left pars triangularis
+LAF04-LAF05	-56.0	28.0	-1.0	n/a	-42.827	44.618	21.251	left pars triangularis
+LAF05-LAF06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LAT01-LAT02	-34.5	10.5	-49.5	n/a	-25.17	32.661	-18.17	left inferior temporal
+LAT02-LAT03	-42.5	2.5	-51.5	n/a	-32.617	27.309	-20.341	left inferior temporal
+LAT03-LAT04	-49.0	-6.0	-48.0	n/a	-38.928	20.333	-19.194	left inferior temporal
+LDH01-LDH02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LDH02-LDH03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LDH03-LDH04	-39.5	-23.5	-19.0	n/a	-30.726	-0.212	0.549	left fusiform
+LDH04-LDH05	-45.5	-24.0	-18.5	n/a	-35.877	-0.291	0.539	left fusiform
+LDH05-LDH06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LMT01-LMT02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LMT02-LMT03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LMT03-LMT04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LPF01-LPF02	-22.5	-16.0	78.0	n/a	-18.672	-3.632	81.424	left precentral
+LPF02-LPF03	-32.0	-14.0	71.0	n/a	-26.673	-0.952	75.632	left precentral
+LPF03-LPF04	-41.0	-12.0	63.5	n/a	-34.134	1.381	69.28	left precentral
+LPF04-LPF05	-50.0	-11.5	55.0	n/a	-40.81	3.363	62.392	left precentral
+LPF05-LPF06	-58.5	-12.5	45.0	n/a	-46.651	4.889	54.423	left postcentral
+LPF06-LPF07	-64.0	-12.5	34.5	n/a	-51.211	5.352	45.777	left postcentral
+LPF07-LPF08	-67.0	-13.5	23.0	n/a	-53.761	4.745	36.522	left postcentral
+LPT01-LPT02	-42.0	-90.0	-0.5	n/a	-38.527	-60.36	14.336	left lateral occipital
+LPT02-LPT03	-48.5	-82.5	-5.5	n/a	-43.738	-52.883	10.625	left lateral occipital
+LPT03-LPT04	-53.0	-73.0	-9.0	n/a	-47.366	-44.266	8.416	left lateral occipital
+RAF03-RAF04	46.5	47.5	14.0	n/a	48.157	52.516	34.958	right rostral middle frontal
+RAF04-RAF05	52.0	39.5	8.5	n/a	51.493	44.769	30.091	right pars triangularis
+RAT01-RAT02	27.0	15.0	-48.5	n/a	32.346	31.247	-17.026	right inferior temporal
+RAT02-RAT03	34.0	6.5	-53.0	n/a	38.174	25.857	-22.055	right inferior temporal
+RAT03-RAT04	42.0	-1.5	-51.5	n/a	44.211	18.806	-21.788	right inferior temporal
+RDA01-RDA02	13.5	-8.0	-18.5	n/a	15.07	11.376	2.461	right hippocampus
+RDA02-RDA03	18.5	-8.0	-19.5	n/a	19.997	10.278	2.134	right hippocampus
+RDA03-RDA04	24.0	-8.0	-20.5	n/a	24.919	9.416	1.869	right hippocampus
+RDH01-RDH02	29.5	-23.5	-14.5	n/a	28.341	-4.928	5.642	right hippocampus
+RDH02-RDH03	34.0	-22.5	-15.0	n/a	33.288	-4.246	5.274	right hippocampus
+RDH03-RDH04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RDH04-RDH05	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RDH05-RDH06	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RMT01-RMT02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RMT02-RMT03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RMT03-RMT04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RP01-RP02	37.0	-30.5	71.5	n/a	31.145	-18.863	77.065	right postcentral
+RP02-RP03	47.5	-28.5	63.0	n/a	39.104	-17.366	70.972	right postcentral
+RP03-RP04	55.5	-25.5	54.0	n/a	46.139	-15.73	64.306	right supramarginal
+RP04-RP05	61.5	-23.5	45.0	n/a	52.057	-14.061	56.498	right supramarginal
+RP05-RP06	65.5	-22.5	35.0	n/a	56.082	-12.48	47.96	right supramarginal
+RPT01-RPT02	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPT02-RPT03	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+RPT03-RPT04	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+LDA01-LDA02	-16.5	-11.5	-20.0	n/a	-10.279	10.186	0.677	left hippocampus
+LDA02-LDA03	-21.5	-12.0	-20.0	n/a	-15.219	9.032	0.92	left hippocampus
+LDA03-LDA04	-27.0	-12.5	-20.0	n/a	-20.112	8.007	0.681	left hippocampus
+LDA04-LDA05	-33.5	-13.5	-20.0	n/a	-24.765	7.216	0.529	left hippocampus
+LDA05-LDA06	-39.0	-15.5	-20.0	n/a	-29.709	6.298	0.835	left hippocampus
+LP03-LP04	-47.0	-24.0	64.0	n/a	-39.034	-8.523	68.221	left postcentral
+LP04-LP05	-56.5	-24.0	54.0	n/a	-46.142	-6.878	60.68	left postcentral
+LP05-LP06	-63.5	-25.0	42.0	n/a	-51.637	-5.569	51.647	left supramarginal
+LP06-LP07	-66.5	-24.5	31.0	n/a	-54.747	-4.649	43.267	left supramarginal
+LP07-LP08	-68.0	-24.0	20.0	n/a	-56.104	-3.852	34.506	left supramarginal
+RAF01-RAF02	30.0	61.0	23.5	n/a	34.925	64.878	43.725	right superior frontal
+RAF02-RAF03	39.0	55.0	19.0	n/a	42.362	58.978	39.758	right rostral middle frontal
+RAF05-RAF06	54.0	30.5	3.0	n/a	52.848	36.204	25.33	right pars triangularis
+RPF01-RPF02	31.0	-21.5	75.0	n/a	27.088	-11.58	81.736	right precentral
+RPF02-RPF03	41.0	-20.5	68.0	n/a	35.05	-10.319	75.581	right precentral
+RPF03-RPF04	49.5	-17.0	59.5	n/a	42.575	-8.924	68.898	right postcentral
+RPF04-RPF05	57.5	-15.0	51.0	n/a	49.174	-7.391	61.641	right postcentral
+RPF05-RPF06	63.0	-14.5	41.5	n/a	54.364	-5.715	53.763	right postcentral
+RPF06-RPF07	65.5	-13.5	30.0	n/a	57.465	-3.995	44.65	right postcentral
+RPF07-RPF08	67.0	-13.0	17.0	n/a	58.72	-2.235	34.326	right postcentral
