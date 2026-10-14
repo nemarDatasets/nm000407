@@ -44,7 +44,7 @@
     },
     {
       "Name": "NEMAR repackaging (b3w5_build_normative.py)",
-      "Description": "Renamed clips to BIDS, wrote sidecars from the EDF headers and the release metadata, set the day of the EDF header processing date to 01; no signal change."
+      "Description": "Renamed clips to BIDS, wrote sidecars from the EDF headers and the release metadata, set the day and month of the EDF header processing date to 01 January (year and time kept); no signal change."
     }
   ],
   "SourceDatasets": [

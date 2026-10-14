@@ -49,13 +49,13 @@ notch (Q=100) at 60, 120 and 180 Hz, zero phase; downsampling to the lowest fact
 Recording sampling rates were 256-1024 Hz before processing.
 
 ## Changes made for NEMAR
-Clips renamed to BIDS and sidecars written. In each EDF only the day of the header start date was set to 01 (the date is
-the authors' processing date, 03/04 June 2024); all other bytes are unchanged. SHA-256 of every original EDF is in
+Clips renamed to BIDS and sidecars written. In each EDF only the header start date was changed: day and month set to 01 January,
+year and time kept (the date is the authors' processing date, June 2024); all other bytes are unchanged. SHA-256 of every original EDF is in
 `edf_mapping.tsv`.
 
 ## Privacy
 EDF patient field is `X X X X` in the release. No names, hospital record numbers or acquisition dates are present; the only
-date (EDF processing date) keeps year and month with day 01. Subject codes are the authors' research IDs.
+date (EDF processing date) keeps its year only (day and month set to 01 January). Subject codes are the authors' research IDs.
 
 ## Ethics approval
 medRxiv author declarations of the paper: "The Institutional Review Board of the University of Pennsylvania gave ethical

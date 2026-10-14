@@ -9,6 +9,6 @@ They take no extra storage: each is a git-annex pointer to the same content as t
 `sourcedata/SOURCEDATA_POINTERS.tsv`.
 
 - 0 are `identical`: byte for byte the released file.
-- 3151 are `scrubbed`: the privacy-scrubbed copy used in the BIDS part, not the released bytes. The EDF clips differ from the release only in the header start date (day of month set to 01, header bytes 98-99 and 168-169); `edf_mapping.tsv` gives the SHA-256 of each original.
+- 3151 are `scrubbed`: the privacy-scrubbed copy used in the BIDS part, not the released bytes. The EDF clips differ from the release only in the header start date (day and month set to 01 January, year and time kept; header bytes 98-99, 101-103, 168-169 and 171-172); `edf_mapping.tsv` gives the SHA-256 of each original.
 
 The unscrubbed originals are not redistributed here; they remain available from the public source.
