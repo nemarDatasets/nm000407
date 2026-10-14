@@ -1,12 +1,43 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Normative iEEG sleep and wake atlases (HUP processed clips)",
+  "description": "A derivative intracranial EEG (iEEG) dataset of processed 30-second clips from 108 patients at the Hospital of the University of Pennsylvania, covering wake and sleep stages N2, N3 and REM (3151 clips, about 22 hours). Clips were bipolar re-referenced, notch filtered, downsampled and demeaned. The release accompanies normative sleep and wake atlases and supports identifying epileptic abnormalities across wakefulness and sleep.",
+  "methods_description": "Night-time 12-hour recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were taken outside the night period, artifact-free and away from seizures. Scalp, EKG and artifact channels were removed, followed by bipolar re-referencing, 60/120/180 Hz zero-phase IIR notch filtering (Q=100), downsampling to the lowest factor above 200 Hz, and removal of the channel mean.",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Akash Pattnaik": {},
     "Brian Litt": {
       "orcid": "0000-0003-2732-6927"
     }
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "normative atlas"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.26275/xhte-d11l",
@@ -72,18 +103,24 @@
     },
     {
       "funder_name": "Burroughs Wellcome Fund"
+    },
+    {
+      "funder_name": "Jonathan and Bonnie Rothberg"
+    },
+    {
+      "funder_name": "Mirowski Family Foundation"
+    },
+    {
+      "funder_name": "Neil and Barbara Smit"
     }
   ],
-  "title": "Normative iEEG sleep and wake atlases (HUP processed clips)",
-  "license": "CC-BY-NC-SA-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "4.06 GB (3157 files)"
+    "8.07 GB (6308 files)"
   ],
   "formats": [
     ".csv",
@@ -95,35 +132,8 @@
     ".npz",
     ".pkl",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "description": "A derivative dataset of processed intracranial EEG (sleep and wake) clips from patients with epilepsy at the Hospital of the University of Pennsylvania, used to build normative atlases of sleep and wake iEEG activity. It contains 3151 30-second clips from 108 participants across wake, N2, N3 and REM stages, plus channel-level metadata on region, seizure-onset zone, spike rate and resection. The clips are bipolar-referenced, notch-filtered, downsampled and demeaned. They accompany a study showing that normative iEEG highlights epileptic abnormalities across wakefulness and sleep.",
-  "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were selected outside the night period, free of artifact and away from seizures, at least 24 h after implantation. Scalp, EKG and artifact channels were removed, and the signals were bipolar re-referenced and notch filtered at 60/120/180 Hz. The data were then downsampled to the lowest factor above 200 Hz and the channel mean was removed.",
-  "keywords": [
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "stereo-EEG"
-    },
-    {
-      "term": "normative atlas"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    }
-  ],
-  "source_hash": "cad1a282a64a99a1a08583abf97ddca19db6dab949bf1a72cc430d592bfcc19a"
+  "source_hash": "911bf8dd824fd9968900c5bf97d855216a2244edd5d6f9c5f2d2304826ef99ca"
 }
