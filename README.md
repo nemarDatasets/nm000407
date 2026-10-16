@@ -66,3 +66,9 @@ Verbatim from the paper's Funding statement (see dataset_description.json).
 
 ## Licence
 CC-BY-NC-SA-4.0 (Pennsieve licence field: "Creative Commons Attribution - NonCommercial-ShareAlike"). Non-commercial use only.
+
+## Consent and sharing scope
+This is a redistribution of a public Pennsieve Discover release (dataset 414, version 1, CC-BY-NC-SA-4.0) that the
+depositors published for open download; no additional consent was collected for this copy. Its sharing scope is the
+same as the source's: public, non-commercial, with attribution and share-alike. Recording dates are reduced to the year
+(EDF start dates set to 01 January of the recording year). The Pennsieve cover image (banner.jpg) is not included.
