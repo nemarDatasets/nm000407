@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Pattnaik-2025-normative-10.1101/2025.09.10.25335533",
-  "description": "A derivative intracranial EEG dataset providing processed 30-second clips from 108 epilepsy patients at the Hospital of the University of Pennsylvania, spanning wakefulness and sleep stages (N2, N3, REM). Clips are bipolar-referenced, notch-filtered, downsampled and demeaned. The release accompanies normative sleep and wake atlases and associated metadata used to identify epileptic abnormalities. It is a NEMAR redistribution of Pennsieve Discover dataset 414.",
-  "methods_description": "Night-time 12-hour iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were chosen outside the night period, artifact-free and away from seizures. Scalp, EKG and artifact channels were removed, followed by bipolar re-referencing, 60/120/180 Hz zero-phase IIR notch filtering, downsampling to the lowest factor above 200 Hz, and channel mean removal.",
+  "title": "Normative iEEG sleep and wake atlases: processed HUP clips (Pattnaik-2025-normative-10.1101/2025.09.10.25335533)",
+  "description": "Processed intracranial EEG (SEEG/ECoG) clips from patients with epilepsy at the Hospital of the University of Pennsylvania, used to build normative atlases of sleep and wakefulness. The derivative release contains 3151 preprocessed clips (wake, N2, N3, REM) from 108 participants, with bipolar montage, notch filtering and downsampling. It also includes z-scores computed against the normative atlases and de-identified channel metadata. It supports identification of epileptic abnormalities across brain states.",
+  "methods_description": "Night-time 12-h recordings, at least 24 h post-implantation, were sleep-staged in 30-s epochs with SleepSEEG. The 30-s interval at the midpoint of the longest continuous run of each stage was selected, and artifact-free awake clips were chosen outside the night period. Scalp, EKG and artifact channels were removed. Signals were bipolar re-referenced, notch filtered at 60/120/180 Hz (zero-phase IIR), downsampled to the lowest factor above 200 Hz, and demeaned per channel.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,9 +33,7 @@
       "term": "normative atlas"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "Electrocorticography"
     }
   ],
   "related_identifiers": [
@@ -87,7 +85,7 @@
     {
       "funder_name": "NSF",
       "award_number": "DGE-1845298",
-      "award_title": "NSF Graduate Research Fellowship Program"
+      "award_title": "NSF-GRFP"
     },
     {
       "funder_name": "NINDS",
@@ -103,6 +101,15 @@
     },
     {
       "funder_name": "Burroughs Wellcome Fund"
+    },
+    {
+      "funder_name": "Jonathan and Bonnie Rothberg"
+    },
+    {
+      "funder_name": "Mirowski Family Foundation"
+    },
+    {
+      "funder_name": "Neil and Barbara Smit"
     }
   ],
   "resource_type_general": "Dataset",
@@ -125,5 +132,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2dc986a9d1ff093dbca7c9ac3fc5e671bce2f9b98150ab4170bf34b118ff5374"
+  "source_hash": "346cc58b44917da5cc90bb5a37b86428ce4019ab81e83f2a8af4456429989481"
 }
