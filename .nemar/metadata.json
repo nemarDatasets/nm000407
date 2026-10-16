@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Normative iEEG sleep and wake atlases (HUP processed clips)",
-  "description": "A derivative intracranial EEG (iEEG) dataset of processed 30-second clips from 108 patients at the Hospital of the University of Pennsylvania, covering wake and sleep stages N2, N3 and REM (3151 clips, about 22 hours). Clips were bipolar re-referenced, notch filtered, downsampled and demeaned. The release accompanies normative sleep and wake atlases and supports identifying epileptic abnormalities across wakefulness and sleep.",
-  "methods_description": "Night-time 12-hour recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were taken outside the night period, artifact-free and away from seizures. Scalp, EKG and artifact channels were removed, followed by bipolar re-referencing, 60/120/180 Hz zero-phase IIR notch filtering (Q=100), downsampling to the lowest factor above 200 Hz, and removal of the channel mean.",
+  "title": "Pattnaik-2025-normative-10.1101/2025.09.10.25335533",
+  "description": "This derivative dataset provides processed intracranial EEG (SEEG/ECoG) clips from 108 epilepsy patients at the Hospital of the University of Pennsylvania, covering wake and sleep stages (N2, N3, REM). It includes bipolar-montage EDF clips, channel-level metadata (region, seizure-onset zone, spike rate, resection), and normative z-scores derived from sleep and awake atlases. It supports the identification of epileptic abnormalities against normative intracranial activity across wakefulness and sleep.",
+  "methods_description": "Night-time 12-h recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were selected outside the night period, artifact-free and away from seizures. Scalp, EKG and artifact channels were removed, and the data were bipolar re-referenced, notch filtered at 60/120/180 Hz, downsampled to the lowest factor above 200 Hz, and demeaned.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,22 +20,20 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
       "term": "normative atlas"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "electrocorticography"
     }
   ],
   "related_identifiers": [
@@ -103,15 +101,6 @@
     },
     {
       "funder_name": "Burroughs Wellcome Fund"
-    },
-    {
-      "funder_name": "Jonathan and Bonnie Rothberg"
-    },
-    {
-      "funder_name": "Mirowski Family Foundation"
-    },
-    {
-      "funder_name": "Neil and Barbara Smit"
     }
   ],
   "resource_type_general": "Dataset",
@@ -135,5 +124,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "911bf8dd824fd9968900c5bf97d855216a2244edd5d6f9c5f2d2304826ef99ca"
+  "source_hash": "3a771a2b9e91e215b1fe6ab2c023cbbe956cfe8a957bda98c6a027914d1d82b8"
 }
