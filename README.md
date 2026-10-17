@@ -72,3 +72,7 @@ This is a redistribution of a public Pennsieve Discover release (dataset 414, ve
 depositors published for open download; no additional consent was collected for this copy. Its sharing scope is the
 same as the source's: public, non-commercial, with attribution and share-alike. Recording dates are reduced to the year
 (EDF start dates set to 01 January of the recording year). The Pennsieve cover image (banner.jpg) is not included.
+
+## Low-amplitude channels in sub-RID0068 (checked 17 Oct 2026)
+
+In sub-RID0068 most channels are very small: robust SD after a 1 Hz high-pass has a median of 0.35-0.39 µV (10th percentile 0.18 µV) in both wake runs, against 17-63 µV in the other subjects checked; a minority of its channels are normal (90th percentile 26-93 µV), and three hippocampal bipolar channels are constant. The EDF headers of RID0068 have the same calibration as the other subjects (physical dimension uV, ±410-924 µV for ±32767 counts, 0.056-0.062 µV per count), so this is not a header scale error that can be corrected here; it is how the normative-atlas source delivered these channels. Treat RID0068 amplitudes with caution (exclude or normalise per channel).
