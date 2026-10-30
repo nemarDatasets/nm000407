@@ -76,3 +76,13 @@ same as the source's: public, non-commercial, with attribution and share-alike. 
 ## Low-amplitude channels in sub-RID0068 (checked 17 Oct 2026)
 
 In sub-RID0068 most channels are very small: robust SD after a 1 Hz high-pass has a median of 0.35-0.39 µV (10th percentile 0.18 µV) in both wake runs, against 17-63 µV in the other subjects checked; a minority of its channels are normal (90th percentile 26-93 µV), and three hippocampal bipolar channels are constant. The EDF headers of RID0068 have the same calibration as the other subjects (physical dimension uV, ±410-924 µV for ±32767 counts, 0.056-0.062 µV per count), so this is not a header scale error that can be corrected here; it is how the normative-atlas source delivered these channels. Treat RID0068 amplitudes with caution (exclude or normalise per channel).
+
+## Channel types (Oct 2026)
+
+Every channel in `channels.tsv` is typed `MISC`. Each channel is a bipolar derivation of two adjacent contacts on one
+electrode, and the release (Pennsieve 414 v1: EDF headers, `combined_atlas_metadata.csv`, `normative_parameters.json`) does
+not state, per channel or per subject, whether the electrode is a subdural grid/strip (ECOG) or a depth electrode (SEEG);
+the paper gives cohort totals only (29 subjects primarily ECoG, 76 primarily SEEG; see `channels.json`). No type is
+guessed from channel names. Use `MISC` channels as intracranial bipolar derivations; take ECOG vs SEEG from another source
+if needed. (Point raised in an external review, Oct 2026; checked against the release metadata, which has no electrode-type
+column.)
