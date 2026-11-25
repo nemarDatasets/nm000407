@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Normative iEEG sleep and wake atlases: processed HUP clips",
-  "description": "A derivative intracranial EEG dataset providing processed 30-second clips of wakefulness and sleep stages (N2, N3, REM) from 108 epilepsy patients at the Hospital of the University of Pennsylvania. Clips are bipolar-referenced, notch-filtered, downsampled and demeaned, and are accompanied by normative atlas z-scores and deidentified channel metadata. The data support normative sleep and wake iEEG atlases used to highlight epileptic abnormalities.",
-  "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were chosen outside the night period, artifact-free and away from seizures. Scalp/EKG and artifact channels were removed, signals were bipolar re-referenced, notch filtered at 60/120/180 Hz, downsampled to the lowest factor above 200 Hz, and channel means were removed.",
+  "description": "A derivative intracranial EEG dataset of normative sleep and wake atlases built from 30-second clips of wakefulness and sleep stages (N2, N3, REM) from 108 epilepsy patients at the Hospital of the University of Pennsylvania. The clips are preprocessed (bipolar montage, notch filtering, downsampling, demeaning) and accompany per-channel region, seizure-onset-zone, spike-rate and resection metadata. The data support normative z-score mapping to highlight epileptic abnormalities across wakefulness and sleep.",
+  "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were taken outside the night period, artifact-free, away from seizures and at least 24 h after implantation. Scalp, EKG and artifact channels were removed, then bipolar re-referencing, 60/120/180 Hz zero-phase IIR notch filtering, downsampling to the lowest factor above 200 Hz and channel mean removal were applied.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,12 +26,12 @@
       "term": "sleep"
     },
     {
-      "term": "normative atlas"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "normative atlas"
     }
   ],
   "related_identifiers": [
@@ -83,7 +83,7 @@
     {
       "funder_name": "NSF",
       "award_number": "DGE-1845298",
-      "award_title": "NSF-GRFP"
+      "award_title": "NSF Graduate Research Fellowship Program"
     },
     {
       "funder_name": "NINDS",
@@ -117,9 +117,10 @@
     ".npy",
     ".npz",
     ".pkl",
+    ".py",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "080334d9b191aa40aed7ca74e4d45ca118fbd82c9f7ad53f984525e8b0ecbe1b"
+  "source_hash": "76b012bfb58c1877b34e4c026212491879476e3491cc280c46081c1159bb464a"
 }
