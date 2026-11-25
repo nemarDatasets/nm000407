@@ -1,3 +1,7 @@
+1.0.1 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Normative iEEG sleep and wake atlases: processed HUP clips'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 Unreleased (Oct 2026)
   - README: section 'Channel types' (why every channel is MISC: the release does not state ECOG vs SEEG).
 

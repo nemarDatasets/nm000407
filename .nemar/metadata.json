@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Normative iEEG sleep and wake atlases: processed HUP clips (Pattnaik-2025-normative-10.1101/2025.09.10.25335533)",
+  "title": "Normative iEEG sleep and wake atlases: processed HUP clips",
   "description": "A derivative intracranial EEG dataset providing processed 30-second clips of wakefulness and sleep stages (N2, N3, REM) from 108 epilepsy patients at the Hospital of the University of Pennsylvania. Clips are bipolar-referenced, notch-filtered, downsampled and demeaned, and are accompanied by normative atlas z-scores and deidentified channel metadata. The data support normative sleep and wake iEEG atlases used to highlight epileptic abnormalities.",
   "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were chosen outside the night period, artifact-free and away from seizures. Scalp/EKG and artifact channels were removed, signals were bipolar re-referenced, notch filtered at 60/120/180 Hz, downsampled to the lowest factor above 200 Hz, and channel means were removed.",
   "license": "CC-BY-NC-SA-4.0",
