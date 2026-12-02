@@ -1,5 +1,5 @@
 {
-  "Name": "Normative iEEG sleep and wake atlases: processed HUP clips",
+  "Name": "Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-SA-4.0",
@@ -49,10 +49,10 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.26275/xhte-d11l",
+      "DOI": "10.26275/xhte-d11l",
       "URL": "https://discover.pennsieve.io/datasets/414/version/1",
       "Version": "1"
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

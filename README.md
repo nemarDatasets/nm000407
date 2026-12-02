@@ -86,3 +86,16 @@ the paper gives cohort totals only (29 subjects primarily ECoG, 76 primarily SEE
 guessed from channel names. Use `MISC` channels as intracranial bipolar derivations; take ECOG vs SEEG from another source
 if needed. (Point raised in an external review, Oct 2026; checked against the release metadata, which has no electrode-type
 column.)
+
+## Citation and contact
+
+Akash Pattnaik, Brian Litt. "Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)". https://discover.pennsieve.io/datasets/414/version/1. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-NC-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The Institutional Review Board of the University of Pennsylvania gave ethical approval for this work..
+
+## At a glance
+
+- 108 participant(s); task(s): sleepN2, sleepN3, sleepREM, wake (conversion is signal-identical; details in Conversion below).
