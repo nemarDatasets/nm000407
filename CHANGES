@@ -1,3 +1,6 @@
+1.0.3 2026-12-11
+  - Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+
 1.0.2 2026-12-02
   - Enrichment: Name 'Normative iEEG sleep and wake atlases: processed HUP clips' -> author title.
   - Enrichment: SourceDatasets DOI bare.

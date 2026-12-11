@@ -89,7 +89,7 @@ column.)
 
 ## Citation and contact
 
-Akash Pattnaik, Brian Litt. "Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)". https://discover.pennsieve.io/datasets/414/version/1. This deposit is a signal-identical BIDS conversion of that release.
+Akash Pattnaik, Brian Litt. "Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)". https://discover.pennsieve.io/datasets/414/version/1. This deposit is a BIDS-converted BIDS conversion of that release.
 
 ## Licence and ethics status (2026-12-02)
 
@@ -98,4 +98,4 @@ Akash Pattnaik, Brian Litt. "Normative iEEG sleep and wake atlases: processed HU
 
 ## At a glance
 
-- 108 participant(s); task(s): sleepN2, sleepN3, sleepREM, wake (conversion is signal-identical; details in Conversion below).
+- 108 participant(s); task(s): sleepN2, sleepN3, sleepREM, wake (conversion is BIDS-converted; details in Conversion below).
