@@ -1,5 +1,5 @@
 {
-  "Name": "Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)",
+  "Name": "Normative iEEG sleep and wake atlases",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-SA-4.0",
