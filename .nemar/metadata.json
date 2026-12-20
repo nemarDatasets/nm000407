@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Normative iEEG sleep and wake atlases",
-  "description": "This derivative dataset provides preprocessed intracranial EEG (iEEG) clips from 108 patients at the Hospital of the University of Pennsylvania, covering wakefulness and sleep stages N2, N3 and REM (3151 clips, about 22 h). It accompanies normative sleep and wake atlases, with z-scores and deidentified metadata used to identify epileptic abnormalities across brain states. Signals are bipolar re-referenced, notch filtered, downsampled and demeaned. Part of the data is derived from the Open MNI iEEG Atlas.",
-  "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were selected outside the night period, artifact-free and away from seizures. Scalp, EKG and artifact channels were removed, and the signals were bipolar re-referenced and notch filtered at 60, 120 and 180 Hz (zero-phase IIR, Q=100). They were then downsampled to the lowest factor above 200 Hz and demeaned per channel.",
+  "description": "Normative intracranial EEG (iEEG) atlases of sleep and wakefulness derived from 108 epilepsy patients at the University of Pennsylvania. The release contains 3,151 preprocessed 30-second clips (about 22 hours) from wake, N2, N3 and REM sleep, in bipolar montage, together with normative z-scores, atlas features and de-identified clinical metadata. It accompanies a study using these atlases to highlight epileptic abnormalities across wakefulness and sleep, and is a NEMAR redistribution of a Pennsieve Discover release.",
+  "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were taken outside the night period, artifact-free and away from seizures. Scalp and EKG channels and artifact channels were removed. Signals were bipolar re-referenced, notch filtered at 60/120/180 Hz, downsampled to a rate above 200 Hz, and demeaned per channel.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -85,7 +85,7 @@
     {
       "funder_name": "NSF",
       "award_number": "DGE-1845298",
-      "award_title": "NSF Graduate Research Fellowship Program"
+      "award_title": "NSF-GRFP"
     },
     {
       "funder_name": "NINDS",
@@ -128,5 +128,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1e8b63f30695fbe44e7ef5362fc16ccd59f6fcd5f3e4ac964a1b15cb0d991154"
+  "source_hash": "5ab69288fb6a38e363fcca40f680f6357876430a4143412e1659f1d326929bd7"
 }
