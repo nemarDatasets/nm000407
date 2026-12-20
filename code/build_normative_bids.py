@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""b3w5 c-normative: BIDS-iEEG *derivative* dataset from Pennsieve 414 v1 (processed 30-s clips, Pattnaik/Ong et al.).
+"""BIDS-iEEG *derivative* dataset from Pennsieve 414 v1 (processed 30-s clips, Pattnaik/Ong et al.).
 The release is processed data (bipolar montage, 60/120/180 Hz notch, downsampled to ~200-256 Hz, demeaned; paper Methods),
 so the dataset is DatasetType=derivative. Per clip: sub-RIDxxxx/ieeg/sub-RIDxxxx_task-<stage>_run-<k>_ieeg.edf
 (+ _ieeg.json, _channels.tsv, _channels.json). Only change to the EDF bytes: the header start date (a processing date,
 [processing date removed]) gets day 01 (bytes 168-175 and the 'Startdate' token of the recording field); everything else byte-identical
 (verified by comparing all other bytes). Non-EDF release files go byte-identical to sourcedata/pennsieve-414-v1/.
-Usage: b3w5_build_normative.py"""
+Usage: build_normative_bids.py"""
 import csv, collections, glob, hashlib, json, os, re, shutil, sys
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/work/c-normative"
+R = os.environ.get("DATA_ROOT", "<PATH_TO_DATA>")
 SRC = f"{R}/sourcedata_dl"
 T = f"{R}/bids"
 if os.path.exists(f"{T}/.nemar") or os.path.exists(f"{T}/.git"):
@@ -158,7 +158,7 @@ with open(f"{SD}/edf_mapping.tsv", "w") as o:
 open(f"{T}/.bidsignore", "w").write("sourcedata/\n")
 man = json.load(open(f"{SRC}/manifest.json"))
 authors = [c["first_name"] + " " + c["last_name"] for c in man["contributors"]]
-dd = {"Name": "Normative iEEG sleep and wake atlases (HUP processed clips)",
+dd = {"Name": "Normative iEEG sleep and wake atlases",
       "BIDSVersion": "1.10.0", "DatasetType": "derivative",
       "License": "CC-BY-NC-SA-4.0",
       "Authors": authors,
@@ -176,14 +176,14 @@ dd = {"Name": "Normative iEEG sleep and wake atlases (HUP processed clips)",
       "Keywords": ["epilepsy", "normative", "seeg", "ieeg", "sleep", "ecog"],
       "GeneratedBy": [{"Name": "Pattnaik-sleep-atlas preprocessing (data authors)", "CodeURL": "https://github.com/penn-cnt/Pattnaik-sleep-atlas",
                        "Description": "Per the paper (Methods): 12-h night-time recordings staged with SleepSEEG; the 30-s interval at the midpoint of the longest continuous run of each stage selected; awake clips selected outside the night period (artifact-free, away from seizures, >=24 h after implantation); scalp/EKG channels removed; artifact channels removed; bipolar re-referencing; 60/120/180 Hz IIR notch (Q=100, zero-phase); downsampling to the lowest factor above 200 Hz; channel mean removed."},
-                      {"Name": "NEMAR repackaging (b3w5_build_normative.py)", "Description": "Renamed clips to BIDS, wrote sidecars from the EDF headers and the release metadata, set the day of the EDF header processing date to 01; no signal change."}],
+                      {"Name": "NEMAR repackaging (build_normative_bids.py)", "Description": "Renamed clips to BIDS, wrote sidecars from the EDF headers and the release metadata, set the day of the EDF header processing date to 01; no signal change."}],
       "SourceDatasets": [{"DOI": "doi:10.26275/xhte-d11l", "URL": "https://discover.pennsieve.io/datasets/414/version/1", "Version": "1"}]}
 json.dump(dd, open(f"{T}/dataset_description.json", "w"), indent=2, ensure_ascii=False)
 
 n_by_task = collections.Counter(r[1] for r in rows)
 tot_h = sum(r[5] for r in rows) / 3600
 pv = open(f"{SRC}/readme.md").read().strip()
-readme = f"""# Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)
+readme = f"""# Normative iEEG sleep and wake atlases
 
 ## Overview
 NEMAR redistribution of Pennsieve Discover dataset 414, version 1 (doi:10.26275/xhte-d11l; Penn CNT; licence on the record:

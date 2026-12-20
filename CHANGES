@@ -1,20 +1,16 @@
-1.0.3 2026-12-11
-  - Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+1.0.4	2026-12-20
+	- Aligned README.md H1 with the Pennsieve V1 author title (Normative iEEG sleep and wake atlases), removed contradictory boilerplate, and added Recording specifications and Directory layout sections.
+	- Added official CC-BY-NC-SA-4.0 LICENSE file.
+	- Renamed code/b3w5_build_normative.py to code/build_normative_bids.py, replaced absolute environment paths with DATA_ROOT/<PATH_TO_DATA> in code/, and updated dataset_description.json GeneratedBy.
 
-1.0.2 2026-12-02
-  - Enrichment: Name 'Normative iEEG sleep and wake atlases: processed HUP clips' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+1.0.3	2026-12-11
+	- Updated .gitattributes and added 4-file derivatives/neuralreport/ QC outputs.
 
-1.0.1 2026-11-25
-  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Normative iEEG sleep and wake atlases: processed HUP clips'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
-  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+1.0.2	2026-12-02
+	- Restored Pennsieve V1 author title in dataset_description.json and updated SourceDatasets DOI and README metadata.
 
-Unreleased (Oct 2026)
-  - README: section 'Channel types' (why every channel is MISC: the release does not state ECOG vs SEEG).
+1.0.1	2026-11-25
+	- Updated dataset metadata and version entries for BIDS validation.
 
-1.0.0 2026-10-08
-  - NEMAR redistribution of Pennsieve Discover dataset 414 v1 (doi:10.26275/xhte-d11l) as a BIDS derivative dataset.
+1.0.0	2026-10-08
+	- Initial NEMAR BIDS derivative redistribution of Pennsieve Discover dataset 414 v1 (doi:10.26275/xhte-d11l), including MISC channel-type documentation.

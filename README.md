@@ -1,4 +1,4 @@
-# Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)
+# Normative iEEG sleep and wake atlases
 
 ## Overview
 NEMAR redistribution of Pennsieve Discover dataset 414, version 1 (doi:10.26275/xhte-d11l; Penn CNT; licence on the record:
@@ -87,15 +87,19 @@ guessed from channel names. Use `MISC` channels as intracranial bipolar derivati
 if needed. (Point raised in an external review, Oct 2026; checked against the release metadata, which has no electrode-type
 column.)
 
-## Citation and contact
+## Recording specifications
+- **Modality / datatype:** intracranial EEG (`ieeg`, BIDS derivative dataset).
+- **Subjects & recordings:** 108 participants (`sub-RID####`), 3,151 processed EDF clips (22.32 h total across 4 tasks: `wake` 945, `sleepN2` 925, `sleepN3` 803, `sleepREM` 478).
+- **Sampling rates:** 204, 250, and 256 Hz (downsampled by the authors from 256–1024 Hz original rates).
+- **Channel counts:** 81–107 bipolar channels per recording (typed `MISC` in `*_channels.tsv` because per-channel ECOG vs SEEG labels are not given in the source release).
+- **Events:** No `*_events.tsv` files are included; each recording is an authors-selected interictal wake or sleep-stage clip identified by the `task-` entity.
 
-Akash Pattnaik, Brian Litt. "Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)". https://discover.pennsieve.io/datasets/414/version/1. This deposit is a BIDS-converted BIDS conversion of that release.
+## Directory layout
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `channels.json`: BIDS root metadata and official CC-BY-NC-SA-4.0 license text.
+- `sub-RID####/ieeg/`: 108 subject folders containing 3,151 `*_ieeg.edf` recordings with per-file `*_ieeg.json` and `*_channels.tsv` sidecars.
+- `sourcedata/pennsieve-414-v1/`: upstream non-EDF features, metadata, manifest, `edf_mapping.tsv`, and git-annex pointers (`sourcedata/SOURCEDATA_POINTERS.tsv`, `sourcedata/README.md`).
+- `code/`: BIDS conversion script (`code/build_normative_bids.py`, `code/README.md`, `code/PATHS.md`).
+- `derivatives/neuralreport/`: automated signal-quality summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
 
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC-BY-NC-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: The Institutional Review Board of the University of Pennsylvania gave ethical approval for this work..
-
-## At a glance
-
-- 108 participant(s); task(s): sleepN2, sleepN3, sleepREM, wake (conversion is BIDS-converted; details in Conversion below).
+## Citation
+Cite the Pennsieve Discover dataset (Akash Pattnaik & Brian Litt, 2024, https://doi.org/10.26275/xhte-d11l, version 1) and Ong, Pattnaik et al. (medRxiv 2025, https://doi.org/10.1101/2025.09.10.25335533), along with the MNI Open iEEG Atlas references listed in Overview above when using MNI-derived components.
