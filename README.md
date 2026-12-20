@@ -91,13 +91,13 @@ column.)
 - **Modality / datatype:** intracranial EEG (`ieeg`, BIDS derivative dataset).
 - **Subjects & recordings:** 108 participants (`sub-RID####`), 3,151 processed EDF clips (22.32 h total across 4 tasks: `wake` 945, `sleepN2` 925, `sleepN3` 803, `sleepREM` 478).
 - **Sampling rates:** 204, 250, and 256 Hz (downsampled by the authors from 256–1024 Hz original rates).
-- **Channel counts:** 81–107 bipolar channels per recording (typed `MISC` in `*_channels.tsv` because per-channel ECOG vs SEEG labels are not given in the source release).
+- **Channel counts:** 81, 84, 92, 97, 100, 104, 105, and 107 bipolar channels per recording (range 81–107) (typed `MISC` in `*_channels.tsv` because per-channel ECOG vs SEEG labels are not given in the source release).
 - **Events:** No `*_events.tsv` files are included; each recording is an authors-selected interictal wake or sleep-stage clip identified by the `task-` entity.
 
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `channels.json`: BIDS root metadata and official CC-BY-NC-SA-4.0 license text.
 - `sub-RID####/ieeg/`: 108 subject folders containing 3,151 `*_ieeg.edf` recordings with per-file `*_ieeg.json` and `*_channels.tsv` sidecars.
-- `sourcedata/pennsieve-414-v1/`: upstream non-EDF features, metadata, manifest, `edf_mapping.tsv`, and git-annex pointers (`sourcedata/SOURCEDATA_POINTERS.tsv`, `sourcedata/README.md`).
+- `sourcedata/` (3167 upstream source files total: 3151 scrubbed EDF annex pointers under `sourcedata/pennsieve-414-v1/files/processed_eeg_final/` plus 16 upstream metadata, feature, manifest, `edf_mapping.tsv`, `sourcedata/SOURCEDATA_POINTERS.tsv`, and `sourcedata/README.md` files).
 - `code/`: BIDS conversion script (`code/build_normative_bids.py`, `code/README.md`, `code/PATHS.md`).
 - `derivatives/neuralreport/`: automated signal-quality summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
 
