@@ -1,7 +1,5 @@
 # Normative iEEG sleep and wake atlases
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 ## Overview
 NEMAR redistribution of Pennsieve Discover dataset 414, version 1 (doi:10.26275/xhte-d11l; Penn CNT; licence on the record:
 "Creative Commons Attribution - NonCommercial-ShareAlike", written here as CC-BY-NC-SA-4.0). It accompanies
@@ -29,17 +27,11 @@ von Ellenrieder N, et al., 2019. How the human brain sleeps: Direct cortical rec
 - 108 participants (sub-RID####, the Penn research IDs used by the authors), 3151 clips, 22.32 h in total.
   Clips per state: {'sleepN2': 925, 'sleepN3': 803, 'wake': 945, 'sleepREM': 478}. File name: `sub-<id>/ieeg/sub-<id>_task-<state>_run-<k>_ieeg.edf`, where `state` is
   `wake`, `sleepN2`, `sleepN3` or `sleepREM` (release codes W, N2, N3, R) and `k` = release clip index + 1.
-  The original file name of each clip is in `sourcedata/pennsieve-414-v1/edf_mapping.tsv`.
+  The original release files are on the Pennsieve record (see Source).
 - `_channels.tsv`: bipolar channel names from the EDF, units and sampling rate from the EDF header, plus per-channel
   region, seizure-onset-zone flag, mean spike rate and resection flag from the release metadata (see channels.json).
 - `participants.tsv`: Engel outcome at 12 and 24 months (release metadata) and the authors' 'bad sleep staging' flag.
-- `sourcedata/pennsieve-414-v1/`: every non-EDF file of the release, byte-identical: `files/features/all_features.npz`
-  (band power / coherence features, normative z-scores; dims documented in the npz), `files/metadata/`
-  (`combined_atlas_metadata.csv`: per-bipolar-channel MNI/mm/voxel coordinates, atlas regions, SOZ, spike rates,
-  resection and Engel for HUP and the MNI Open iEEG Atlas channels; `normative_parameters.json`; `resected_channels.pkl`;
-  `bad_sleep_stage_patients.npy`), `files/processed_eeg_final/existing_files.csv` and `empty_files.txt` (the authors'
-  lists of written and empty clips), the Pennsieve readme, manifest, changelog, banner and file records, and the Pennsieve
-  file listing with checksums.
+- The release's source files (features, atlas metadata tables, original EDF clips) are not part of this NEMAR copy; get them from the Pennsieve record (see Source).
 
 ## Processing (from the paper's Methods)
 Night-time (8 PM-8 AM) 12-h recordings at least 24 h after implantation without clinical seizures were staged in 30-s
@@ -52,14 +44,16 @@ Recording sampling rates were 256-1024 Hz before processing.
 
 ## Changes made for NEMAR
 Clips renamed to BIDS and sidecars written. In each EDF only the header start date was changed: day and month set to 01 January,
-year and time kept (the date is the authors' processing date, June 2024); all other bytes are unchanged. SHA-256 of every original EDF is in
-`edf_mapping.tsv`.
+year and time kept (the date is the authors' processing date, June 2024); all other bytes are unchanged. 
 
 ## Privacy
 EDF patient field is `X X X X` in the release. No names, hospital record numbers or acquisition dates are present; the only
 date (EDF processing date) keeps its year only (day and month set to 01 January). Subject codes are the authors' research IDs.
 
-## Ethics approval
+## Source
+Pennsieve Discover dataset 414, version 1: https://discover.pennsieve.io/datasets/414/version/1 (doi:10.26275/xhte-d11l).
+
+## Ethics
 medRxiv author declarations of the paper: "The Institutional Review Board of the University of Pennsylvania gave ethical
 approval for this work."
 
@@ -99,7 +93,6 @@ column.)
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `channels.json`: BIDS root metadata and official CC-BY-NC-SA-4.0 license text.
 - `sub-RID####/ieeg/`: 108 subject folders containing 3,151 `*_ieeg.edf` recordings with per-file `*_ieeg.json` and `*_channels.tsv` sidecars.
-- `sourcedata/` (3167 upstream source files total: 3151 scrubbed EDF annex pointers under `sourcedata/pennsieve-414-v1/files/processed_eeg_final/` plus 16 upstream metadata, feature, manifest, `edf_mapping.tsv`, `sourcedata/SOURCEDATA_POINTERS.tsv`, and `sourcedata/README.md` files).
 - `code/`: BIDS conversion script (`code/build_normative_bids.py`, `code/README.md`, `code/PATHS.md`).
 - `derivatives/neuralreport/`: automated signal-quality summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
 

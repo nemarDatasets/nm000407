@@ -1,3 +1,6 @@
+1.0.5	2026-12-25
+	- README no longer describes sourcedata/, which is not part of this copy; added Source section.
+
 1.0.4	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Aligned README.md H1 with the Pennsieve V1 author title (Normative iEEG sleep and wake atlases), removed contradictory boilerplate, and added Recording specifications and Directory layout sections.
