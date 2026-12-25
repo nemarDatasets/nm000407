@@ -1,4 +1,5 @@
 1.0.4	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Aligned README.md H1 with the Pennsieve V1 author title (Normative iEEG sleep and wake atlases), removed contradictory boilerplate, and added Recording specifications and Directory layout sections.
 	- Added official CC-BY-NC-SA-4.0 LICENSE file.
 	- Renamed code/b3w5_build_normative.py to code/build_normative_bids.py, replaced absolute environment paths with DATA_ROOT/<PATH_TO_DATA> in code/, and updated dataset_description.json GeneratedBy.
