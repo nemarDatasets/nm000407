@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Normative iEEG sleep and wake atlases",
-  "description": "Processed intracranial EEG (iEEG) clips from 108 epilepsy patients, covering wake and sleep stages (N2, N3, REM), used to build normative sleep and wake atlases. The derivative dataset includes preprocessed bipolar-montage EDF clips (3151 clips, about 22 h) and associated deidentified metadata. It accompanies a study showing that normative iEEG highlights epileptic abnormalities across wakefulness and sleep.",
-  "methods_description": "Night-time 12-h recordings at least 24 h after implantation were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were selected outside the night period, artifact-free and away from seizures. Preprocessing consisted of removing scalp, EKG and artifact channels, bipolar re-referencing, 60/120/180 Hz zero-phase IIR notch filtering, downsampling to the lowest factor above 200 Hz, and channel mean removal.",
+  "description": "Normative intracranial EEG (iEEG) atlases of wakefulness and sleep (N2, N3, REM) derived from 108 epilepsy patients undergoing ECoG or SEEG monitoring. The dataset contains 3,151 preprocessed 30-s bipolar-montage clips (22.32 h total), together with channel-level metadata such as region, seizure-onset-zone and resection flags. It supports the identification of epileptic abnormalities against normative activity across brain states.",
+  "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest run of each stage was selected. Awake clips were chosen outside the night period, artifact-free and away from seizures. Preprocessing included removal of scalp, EKG and artifact channels, bipolar re-referencing, 60/120/180 Hz zero-phase IIR notch filtering, downsampling to the lowest factor above 200 Hz, and channel mean removal.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -101,9 +101,6 @@
     },
     {
       "funder_name": "Burroughs Wellcome Fund"
-    },
-    {
-      "funder_name": "Mirowski Family Foundation"
     }
   ],
   "resource_type_general": "Dataset",
@@ -112,7 +109,7 @@
     "ieeg"
   ],
   "sizes": [
-    "8.07 GB (6308 files)"
+    "8.01 GB (6304 files)"
   ],
   "formats": [
     ".edf",
@@ -123,5 +120,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a260e14650cd79a3fb9b5b5a8189a1d7e0450a1b8767626b4fddcc1e876edcb7"
+  "source_hash": "0f45a774e606eab572f814735e540f8a5bdaba88d85e691666ea9f0104c897aa"
 }
