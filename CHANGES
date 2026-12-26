@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+	- derivatives/neuralreport: regenerated the signal-quality report from the current recordings and title; no recording changed.
+
 1.0.6	2026-12-26
 	- README: added the HUP clip selection and the scope relative to the MNI Open iEEG Atlas channels.
 	- README: corrected the channel-count range, clip lengths and header-date wording; noted the likely true rate of the 204 Hz files.

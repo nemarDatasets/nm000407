@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Normative iEEG sleep and wake atlases: processed HUP clips (derivative dataset)`.
+Automated signal quality and feasibility summary for `Normative iEEG sleep and wake atlases`.
 
 - **QC Status**: PASSED
 - **Modality**: IEEG
