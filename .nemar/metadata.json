@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Normative iEEG sleep and wake atlases",
-  "description": "This derivative dataset provides processed intracranial EEG (ECoG and SEEG) clips from 108 patients at the Hospital of the University of Pennsylvania, covering wake and sleep stages (N2, N3, REM). The clips are bipolar-referenced, notch-filtered, downsampled and demeaned. They support normative sleep and wake atlases for identifying epileptic abnormalities across brain states. It is a NEMAR redistribution of Pennsieve Discover dataset 414.",
-  "methods_description": "Night-time 12-h recordings, made at least 24 h after electrode implantation, were staged in 30-s epochs with SleepSEEG. The 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were selected outside the night period, free of artifacts and away from seizures. Scalp, EKG and artifact channels were removed. Signals were bipolar re-referenced, notch-filtered at 60/120/180 Hz (zero-phase IIR), downsampled to the lowest factor above 200 Hz, and demeaned per channel.",
+  "description": "A derivative intracranial EEG (iEEG) dataset of processed 24-30 s clips from 108 epilepsy patients at the Hospital of the University of Pennsylvania, covering wake and sleep stages (N2, N3, REM). The clips were preprocessed with bipolar re-referencing, notch filtering, downsampling and demeaning. They accompany normative sleep and wake atlases used to highlight epileptic abnormalities across wakefulness and sleep. Channel-level metadata include region, seizure-onset-zone and resection flags.",
+  "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were chosen outside the night period, artifact-free and away from seizures. Preprocessing included removal of scalp, EKG and artifact channels, bipolar re-referencing, zero-phase IIR notch filtering at 60/120/180 Hz, downsampling to the lowest factor above 200 Hz, and channel mean removal.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,9 +17,7 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "sleep"
     },
     {
       "term": "Epilepsy",
@@ -30,12 +28,10 @@
       "term": "normative atlas"
     },
     {
-      "term": "stereo-EEG"
+      "term": "SEEG"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "ECoG"
     }
   ],
   "related_identifiers": [
@@ -103,9 +99,6 @@
     },
     {
       "funder_name": "Burroughs Wellcome Fund"
-    },
-    {
-      "funder_name": "Mirowski Family Foundation"
     }
   ],
   "resource_type_general": "Dataset",
@@ -125,5 +118,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fd51cfdf4fc337d81cc79e96ac3541f2b1947f4c7aafb08f6269ba7ab3b4896c"
+  "source_hash": "b11f10e913ea78b9b015b48fae79c73a0746d14841176ce133346d4f92e3edd4"
 }
