@@ -95,7 +95,7 @@ column.)
 - **Subjects & recordings:** 108 participants (`sub-RID####`), 3,151 processed EDF clips (22.32 h total across 4 tasks: `wake` 945, `sleepN2` 925, `sleepN3` 803, `sleepREM` 478).
 - **Clip length:** 2,363 clips last 24 s (all 250 and 256 Hz files) and 788 last 30 s (all 204 Hz files). The paper describes 30-s intervals; the lengths here are those of the released EDF files.
 - **Sampling rates:** 204 Hz (788 clips), 250 Hz (541) and 256 Hz (1,822), as written in the EDF headers. In the 204 Hz files, residual 60 Hz mains interference appears at 59.8 Hz (one clip checked per subject), which suggests a true rate near 204.8 Hz (1024/5). The header value is kept.
-- **Channel counts:** 2 to 207 bipolar channels per recording, typed `MISC` in `*_channels.tsv` because the source release does not give per-channel ECoG or SEEG labels.
+- **Channel counts:** 2 to 207 bipolar channels per recording (median 104; the most common count is 84 channels, in 139 recordings), typed `MISC` in `*_channels.tsv` because the source release does not give per-channel ECoG or SEEG labels.
 - **Events:** No `*_events.tsv` files are included; each recording is an authors-selected interictal wake or sleep-stage clip identified by the `task-` entity.
 
 ## Directory layout
