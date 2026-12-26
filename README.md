@@ -23,6 +23,13 @@ Frauscher B, et al., 2018. High frequency oscillations in the normal human brain
 
 von Ellenrieder N, et al., 2019. How the human brain sleeps: Direct cortical recordings from normal human sleep. Annals of Neurology. https://doi.org/10.1002/ana.25651
 
+## Clip selection (HUP cohort only)
+All 3,151 clips and all 108 participants come from the Hospital of the University of Pennsylvania (HUP) cohort: every
+processed EDF clip in the Pennsieve release is included, and none was left out. The release's atlas also uses channels
+from the MNI Open iEEG Atlas (1,772 channels from 106 patients in `combined_atlas_metadata.csv`). The release has no EDF
+clips for those patients, so they are not participants here and no MNI recordings are included. The z-scores, atlas
+tables and other release files are not included either. The authors chose the clips; the criteria are under Processing.
+
 ## Contents
 - 108 participants (sub-RID####, the Penn research IDs used by the authors), 3151 clips, 22.32 h in total.
   Clips per state: {'sleepN2': 925, 'sleepN3': 803, 'wake': 945, 'sleepREM': 478}. File name: `sub-<id>/ieeg/sub-<id>_task-<state>_run-<k>_ieeg.edf`, where `state` is
@@ -67,7 +74,7 @@ CC-BY-NC-SA-4.0 (Pennsieve licence field: "Creative Commons Attribution - NonCom
 This is a redistribution of a public Pennsieve Discover release (dataset 414, version 1, CC-BY-NC-SA-4.0) that the
 depositors published for open download; no additional consent was collected for this copy. Its sharing scope is the
 same as the source's: public, non-commercial, with attribution and share-alike. Recording dates are reduced to the year
-(EDF start dates set to 01 January of the recording year). The Pennsieve cover image (banner.jpg) is not included.
+(EDF start dates are the authors' processing date, set to 01 January 2024). The Pennsieve cover image (banner.jpg) is not included.
 
 ## Low-amplitude channels in sub-RID0068 (checked 17 Oct 2026)
 
@@ -86,8 +93,9 @@ column.)
 ## Recording specifications
 - **Modality / datatype:** intracranial EEG (`ieeg`, BIDS derivative dataset).
 - **Subjects & recordings:** 108 participants (`sub-RID####`), 3,151 processed EDF clips (22.32 h total across 4 tasks: `wake` 945, `sleepN2` 925, `sleepN3` 803, `sleepREM` 478).
-- **Sampling rates:** 204, 250, and 256 Hz (downsampled by the authors from 256–1024 Hz original rates).
-- **Channel counts:** 81, 84, 92, 97, 100, 104, 105, and 107 bipolar channels per recording (range 81–107) (typed `MISC` in `*_channels.tsv` because per-channel ECOG vs SEEG labels are not given in the source release).
+- **Clip length:** 2,363 clips last 24 s (all 250 and 256 Hz files) and 788 last 30 s (all 204 Hz files). The paper describes 30-s intervals; the lengths here are those of the released EDF files.
+- **Sampling rates:** 204 Hz (788 clips), 250 Hz (541) and 256 Hz (1,822), as written in the EDF headers. In the 204 Hz files, residual 60 Hz mains interference appears at 59.8 Hz (one clip checked per subject), which suggests a true rate near 204.8 Hz (1024/5). The header value is kept.
+- **Channel counts:** 2 to 207 bipolar channels per recording, typed `MISC` in `*_channels.tsv` because the source release does not give per-channel ECoG or SEEG labels.
 - **Events:** No `*_events.tsv` files are included; each recording is an authors-selected interictal wake or sleep-stage clip identified by the `task-` entity.
 
 ## Directory layout

@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Participant identifier (sub-RID####), the research code used in the Pennsieve release"
+  },
   "site": {
     "Description": "Recording centre",
     "Levels": {
