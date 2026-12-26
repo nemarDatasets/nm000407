@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Normative iEEG sleep and wake atlases",
-  "description": "Normative intracranial EEG (iEEG) atlases of wakefulness and sleep (N2, N3, REM) derived from 108 epilepsy patients undergoing ECoG or SEEG monitoring. The dataset contains 3,151 preprocessed 30-s bipolar-montage clips (22.32 h total), together with channel-level metadata such as region, seizure-onset-zone and resection flags. It supports the identification of epileptic abnormalities against normative activity across brain states.",
-  "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest run of each stage was selected. Awake clips were chosen outside the night period, artifact-free and away from seizures. Preprocessing included removal of scalp, EKG and artifact channels, bipolar re-referencing, 60/120/180 Hz zero-phase IIR notch filtering, downsampling to the lowest factor above 200 Hz, and channel mean removal.",
+  "description": "This derivative dataset provides processed intracranial EEG (ECoG and SEEG) clips from 108 patients at the Hospital of the University of Pennsylvania, covering wake and sleep stages (N2, N3, REM). The clips are bipolar-referenced, notch-filtered, downsampled and demeaned. They support normative sleep and wake atlases for identifying epileptic abnormalities across brain states. It is a NEMAR redistribution of Pennsieve Discover dataset 414.",
+  "methods_description": "Night-time 12-h recordings, made at least 24 h after electrode implantation, were staged in 30-s epochs with SleepSEEG. The 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were selected outside the night period, free of artifacts and away from seizures. Scalp, EKG and artifact channels were removed. Signals were bipolar re-referenced, notch-filtered at 60/120/180 Hz (zero-phase IIR), downsampled to the lowest factor above 200 Hz, and demeaned per channel.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,7 +17,9 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "sleep"
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
       "term": "Epilepsy",
@@ -101,6 +103,9 @@
     },
     {
       "funder_name": "Burroughs Wellcome Fund"
+    },
+    {
+      "funder_name": "Mirowski Family Foundation"
     }
   ],
   "resource_type_general": "Dataset",
@@ -120,5 +125,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0f45a774e606eab572f814735e540f8a5bdaba88d85e691666ea9f0104c897aa"
+  "source_hash": "fd51cfdf4fc337d81cc79e96ac3541f2b1947f4c7aafb08f6269ba7ab3b4896c"
 }
