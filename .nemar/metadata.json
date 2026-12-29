@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Normative iEEG sleep and wake atlases",
-  "description": "A BIDS derivative redistribution of the Pennsieve Discover release of normative intracranial EEG sleep and wake atlases. It contains 3,151 preprocessed 30-second EDF clips (wake, N2, N3, REM) from 108 epilepsy patients at the Hospital of the University of Pennsylvania, totaling about 22 hours. The clips are bipolar-referenced, notch-filtered, downsampled and demeaned. They accompany a study of normative iEEG that highlights epileptic abnormalities across wakefulness and sleep.",
-  "methods_description": "Night-time 12-h recordings, at least 24 h after implantation and free of clinical seizures, were staged in 30-s epochs with SleepSEEG. The 30-s interval at the midpoint of the longest continuous run of each stage was selected. Awake clips were chosen outside the night period, artifact-free and away from seizures. Scalp and EKG channels and artifact-dominated channels were removed. Signals were bipolar re-referenced, notch-filtered at 60, 120 and 180 Hz (zero-phase IIR, Q=100), downsampled to the lowest factor above 200 Hz, and demeaned per channel.",
+  "description": "A derivative intracranial EEG (SEEG/ECoG) dataset of processed 30-second clips from 108 epilepsy patients at the Hospital of the University of Pennsylvania, covering wake and sleep stages (N2, N3, REM). The clips were used to build normative sleep and wake atlases for identifying epileptic abnormalities across vigilance states. It includes bipolar-montage EDF clips with channel-level region, seizure-onset-zone and resection metadata, and Engel outcome data.",
+  "methods_description": "Night-time 12-h iEEG recordings were staged in 30-s epochs with SleepSEEG, and the 30-s interval at the midpoint of the longest run of each stage was selected. Awake clips were taken outside the night period and were artifact-free and away from seizures. Preprocessing comprised removal of scalp/EKG and artifact channels, bipolar re-referencing, 60/120/180 Hz zero-phase notch filtering, downsampling to the lowest factor above 200 Hz, and channel mean removal.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,12 +26,12 @@
       "term": "sleep"
     },
     {
-      "term": "normative atlas"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "normative atlas"
     }
   ],
   "related_identifiers": [
@@ -83,7 +83,7 @@
     {
       "funder_name": "NSF",
       "award_number": "DGE-1845298",
-      "award_title": "NSF Graduate Research Fellowship Program"
+      "award_title": "NSF-GRFP"
     },
     {
       "funder_name": "NINDS",
@@ -110,7 +110,7 @@
     "ieeg"
   ],
   "sizes": [
-    "4.01 GB (3153 files)"
+    "4.01 GB (3152 files)"
   ],
   "formats": [
     ".edf",
@@ -121,5 +121,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bd6b47a76c56d3a16ef8ae4913d9f71a5f7c6afe94838ff8dd7a7d358187ec35"
+  "source_hash": "e395ee697880a8cb56ec71300766720789170c11c9e70162328eeb59371a6829"
 }
