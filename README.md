@@ -57,6 +57,9 @@ year and time kept (the date is the authors' processing date, June 2024); all ot
 EDF patient field is `X X X X` in the release. No names, hospital record numbers or acquisition dates are present; the only
 date (EDF processing date) keeps its year only (day and month set to 01 January). Subject codes are the authors' research IDs.
 
+## Overlap with other datasets
+Some participants probably also appear, under other codes, in other public datasets from the same hospital (OpenNeuro ds004100, NEMAR nm001508 and nm000438). Do not treat these datasets as independent samples.
+
 ## Source
 Pennsieve Discover dataset 414, version 1: https://discover.pennsieve.io/datasets/414/version/1 (doi:10.26275/xhte-d11l).
 
@@ -79,6 +82,10 @@ same as the source's: public, non-commercial, with attribution and share-alike. 
 ## Low-amplitude channels in sub-RID0068 (checked 17 Oct 2026)
 
 In sub-RID0068 most channels are very small: robust SD after a 1 Hz high-pass has a median of 0.35-0.39 µV (10th percentile 0.18 µV) in both wake runs, against 17-63 µV in the other subjects checked; a minority of its channels are normal (90th percentile 26-93 µV), and three hippocampal bipolar channels are constant. The EDF headers of RID0068 have the same calibration as the other subjects (physical dimension uV, ±410-924 µV for ±32767 counts, 0.056-0.062 µV per count), so this is not a header scale error that can be corrected here; it is how the normative-atlas source delivered these channels. Treat RID0068 amplitudes with caution (exclude or normalise per channel).
+
+## Constant channels
+
+Six channels hold one constant value for the whole clip and are marked `bad`, with the reason in `channels.tsv`, all in `task-wake` run 01: `PP05-PP06` in sub-RID0014, `LL07-LL08` in sub-RID0058, `ROF05-ROF06` in sub-RID0063, and `HIPP01-HIPP02`, `HIPP02-HIPP03` and `HIPP03-HIPP04` in sub-RID0068. In sub-RID0018 wake run 07, six more channels vary by less than 1% of the clip's median channel and stay `good`; check them before use: `LA01-LA02`, `LA02-LA03`, `LA03-LA04`, `LPF01-LPF02`, `LPF02-LPF03` and `LPF03-LPF04`.
 
 ## Channel types (Oct 2026)
 
